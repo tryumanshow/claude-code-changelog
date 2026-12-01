@@ -1,9 +1,10 @@
 # Claude Code Changelog Dashboard
 
-> Checked daily at 06:00 KST | Last updated: 2026-11-26 04:10 UTC
+> Checked daily at 06:00 KST | Last updated: 2026-12-01 09:48 UTC
 
 | 버전 | 날짜 | 추가된 커맨드/약어 | 주요 기능 |
 |------|------|-------------------|----------|
+| **v2.1.333** | 2026-11-30 | — | Added REVIEW.md support to /code-review: local reviews now follow the root REVIEW.md on your repository's default branch / Added the ability for Claude to stop one running agent of a workflow while... |
 | **v2.1.332** | 2026-11-25 | — | Added skills from MCP servers (beta). They show as server:skill in the / menu; other skills keep their names / Added a PreSkillShellCommand hook event that can refuse a skill or command's inline sh... |
 | **v2.1.331** | 2026-11-23 | — | Added Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude Platform on AWS / Added oidc.groups_jsonpath to the Claude apps gateway, ... |
 | **v2.1.330** | 2026-11-20 | `--start-dir` | Added sign-in to organizations managed in Anthropic's Enterprise Admin Console: after claude auth login, Claude Code applies the organization's settings and uses its cloud provider or gateway / Add... |
@@ -83,7 +84,6 @@
 | **v2.1.240** | 2026-08-22 | — | Bug fixes and reliability improvements |
 | **v2.1.239** | 2026-08-21 | — | Cost estimates (/cost, status line, --max-budget-usd) now include the 1.1× US-only-inference premium for data-residency workspaces / Added the one-time fullscreen renderer offer on Bedrock, Vertex,... |
 | **v2.1.238** | 2026-08-20 | `--defer-shutdown-max-min`, `--proxy-authorization-command`, `--proxy-authorization-file` | Added a keybindingFlavor setting: set it to "readline" to make Ctrl+W in the prompt delete back to the previous whitespace, as in Bash; the default ("classic") is unchanged / Plugin marketplaces: h... |
-| **v2.1.237** | 2026-08-20 | — | Added a built-in "Concise" output style: Claude leads with results and skips preamble and narration, while doing the work just as thoroughly. Select it under Output style in /config. |
 
 ---
 
