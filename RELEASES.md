@@ -1,9 +1,11 @@
 # Claude Code Changelog Dashboard
 
-> Checked daily at 06:00 KST | Last updated: 2026-12-02 16:40 UTC
+> Checked daily at 06:00 KST | Last updated: 2026-12-03 20:57 UTC
 
 | 버전 | 날짜 | 추가된 커맨드/약어 | 주요 기능 |
 |------|------|-------------------|----------|
+| **v2.1.336** | 2026-12-03 | — | Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console / Added sup... |
+| **v2.1.335** | 2026-12-03 | `--web`, `/access` | Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans / Added Tab completion for /model, /effort, /mcp, /advisor, /tui and /color argument... |
 | **v2.1.334** | 2026-12-01 | `--health-host`, `--check` | Added a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys (anthropics/claude-code#99239) (anthropics/claude-code#107237) / Wind... |
 | **v2.1.333** | 2026-11-30 | — | Added REVIEW.md support to /code-review: local reviews now follow the root REVIEW.md on your repository's default branch / Added the ability for Claude to stop one running agent of a workflow while... |
 | **v2.1.332** | 2026-11-25 | — | Added skills from MCP servers (beta). They show as server:skill in the / menu; other skills keep their names / Added a PreSkillShellCommand hook event that can refuse a skill or command's inline sh... |
@@ -82,8 +84,6 @@
 | **v2.1.245** | 2026-08-25 | — | Fixed a crash on startup on Linux distributions that ship glibc 2.44 (for example Arch Linux, CachyOS and Fedora Rawhide) |
 | **v2.1.243** | 2026-08-24 | — | Added a Loops breakdown to /usage: per-loop run count, total tokens, tokens per run, and last run, so runaway or chatty /loop tasks are easy to spot / Added modelPicker setting: curate the /model p... |
 | **v2.1.241** | 2026-08-23 | — | Bug fixes and reliability improvements |
-| **v2.1.240** | 2026-08-22 | — | Bug fixes and reliability improvements |
-| **v2.1.239** | 2026-08-21 | — | Cost estimates (/cost, status line, --max-budget-usd) now include the 1.1× US-only-inference premium for data-residency workspaces / Added the one-time fullscreen renderer offer on Bedrock, Vertex,... |
 
 ---
 
