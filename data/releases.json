@@ -1,5 +1,235 @@
 [
   {
+    "version": "2.1.337",
+    "date": "2026-12-04",
+    "commands": [
+      {
+        "name": "/plugin",
+        "context": "improved",
+        "summary": "Added `/plugin install <git address>` in the terminal: type or paste a `git@`, `"
+      },
+      {
+        "name": "/loop",
+        "context": "fixed",
+        "summary": "Fixed `/loop` and other session-only scheduled tasks running twice after forking"
+      },
+      {
+        "name": "--push-outcome-on-release",
+        "context": "fixed",
+        "summary": "Self-hosted runner: Fixed a resumed session getting no branch when git refuses i"
+      },
+      {
+        "name": "/diff",
+        "context": "fixed",
+        "summary": "Fixed `/diff` showing \"No diff content\" instead of file changes when git's `colo"
+      },
+      {
+        "name": "Ctrl+G",
+        "context": "fixed",
+        "summary": "Fixed voice dictation staying on while the external editor (Ctrl+G) was open or "
+      },
+      {
+        "name": "Ctrl+Z",
+        "context": "fixed",
+        "summary": "Fixed voice dictation staying on while the external editor (Ctrl+G) was open or "
+      },
+      {
+        "name": "--allowedTools",
+        "context": "fixed",
+        "summary": "Fixed launches stopping when `--allowedTools` or `--tools` held an old tool name"
+      },
+      {
+        "name": "--tools",
+        "context": "fixed",
+        "summary": "Fixed launches stopping when `--allowedTools` or `--tools` held an old tool name"
+      },
+      {
+        "name": "/login",
+        "context": "fixed",
+        "summary": "Fixed messages being refused after `/login` to the Amazon Bedrock proxy of an or"
+      },
+      {
+        "name": "/feedback",
+        "context": "fixed",
+        "summary": "Fixed `/feedback`, `/bug` and `/share` staying on \"Submitting report…\" and losin"
+      },
+      {
+        "name": "/bug",
+        "context": "fixed",
+        "summary": "Fixed `/feedback`, `/bug` and `/share` staying on \"Submitting report…\" and losin"
+      },
+      {
+        "name": "/share",
+        "context": "fixed",
+        "summary": "Fixed `/feedback`, `/bug` and `/share` staying on \"Submitting report…\" and losin"
+      },
+      {
+        "name": "/list-agents",
+        "context": "fixed",
+        "summary": "Fixed read-only helper processes of the IDE extensions and the desktop app showi"
+      },
+      {
+        "name": "/tui",
+        "context": "fixed",
+        "summary": "Fixed messages from before a compaction disappearing in fullscreen mode after re"
+      },
+      {
+        "name": "/code-review",
+        "context": "fixed",
+        "summary": "Fixed `/code-review` skipping some REVIEW.md rules: past 150,000 bytes, in folde"
+      },
+      {
+        "name": "/mcp",
+        "context": "fixed",
+        "summary": "Fixed Enable, Disable and Clear authentication in `/mcp` and `/plugin` going wro"
+      },
+      {
+        "name": "/desktop",
+        "context": "fixed",
+        "summary": "Fixed `/desktop` exiting and losing the conversation when transcript saving is o"
+      },
+      {
+        "name": "Ctrl+R",
+        "context": "fixed",
+        "summary": "Fixed Ctrl+R starting a prompt history search behind an open slash-command scree"
+      },
+      {
+        "name": "--model",
+        "context": "fixed",
+        "summary": "Fixed `--model default` failing on Amazon Bedrock (Mantle) in headless runs when"
+      },
+      {
+        "name": "/clear",
+        "context": "fixed",
+        "summary": "Fixed Claude Code in a VS Code terminal staying disconnected from the editor aft"
+      },
+      {
+        "name": "Ctrl+C",
+        "context": "improved",
+        "summary": "Improved key hints in many dialogs: one order and wording, and the first Ctrl+C "
+      },
+      {
+        "name": "/usage",
+        "context": "fixed",
+        "summary": "Fixed missing spend limit warnings, and the missing limit in `/usage`, for peopl"
+      },
+      {
+        "name": "Ctrl+O",
+        "context": "fixed",
+        "summary": "Fixed a crash when giving up a search in the transcript view (`ctrl+o`) that beg"
+      },
+      {
+        "name": "Ctrl+X",
+        "context": "improved",
+        "summary": "Improved the file shown when you click a path: it scrolls to the end, ctrl+x tab"
+      },
+      {
+        "name": "/reload-plugins",
+        "context": "improved",
+        "summary": "Improved plugins installed by `claude plugin install` in another terminal or by "
+      },
+      {
+        "name": "--release-idle-session-min",
+        "context": "improved",
+        "summary": "Self-hosted runner: Changed a session re-opened with nothing to run to be releas"
+      },
+      {
+        "name": "--config",
+        "context": "improved",
+        "summary": "Changed `claude plugin configure`, `claude plugin install --config` and `/plugin"
+      },
+      {
+        "name": "/background",
+        "context": "improved",
+        "summary": "Changed ← and `/background` to refuse a session that uses `CLAUDE_CODE_OAUTH_TOK"
+      }
+    ],
+    "features": [
+      "Added overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key, a spinner for a running Progress, and clickable file paths in a mod's Markdown",
+      "Added /plugin install <git address> in the terminal: type or paste a git@, https:// or owner/repo address to install a plugin and use it right away",
+      "Added picture cards for mods: in the terminal, a Button can hold Box and Image elements as one control",
+      "Added built_in to the MCP server details that hooks receive: Claude Desktop sets it on its own servers, some of which run commands or control the computer",
+      "Added \"Run in background\" for a running skill in Desktop, cloud and Remote Control sessions, except on third-party providers; background: false in its frontmatter keeps it in the conversation",
+      "Fixed /loop and other session-only scheduled tasks running twice after forking a session that is still open",
+      "Self-hosted runner: Fixed a resumed session getting no branch when git refuses its pushed branch under --push-outcome-on-release, unless the local branch has unpushed commits",
+      "Fixed /diff showing \"No diff content\" instead of file changes when git's color.ui or color.diff is always",
+      "Fixed voice dictation staying on while the external editor (Ctrl+G) was open or Claude Code was suspended (Ctrl+Z)",
+      "Fixed launches stopping when --allowedTools or --tools held an old tool name or a bare *, and the resume command printed at exit being refused for some lists (regression in 2.1.333)",
+      "Fixed messages being refused after /login to the Amazon Bedrock proxy of an organization managed in Anthropic's Enterprise Admin Console: Claude Code can now restart into the conversation",
+      "Fixed /feedback, /bug and /share staying on \"Submitting report…\" and losing what you typed when the report couldn't be built",
+      "Windows: Fixed long Bash commands being cut short in Git Bash, and improved error notes and cd into temp folders, on Bedrock, Vertex, Foundry, gateway sign-ins, and with telemetry off",
+      "Fixed /feedback ignoring clicks on its answers, offering to send a transcript that is too large, and not saying when one you chose was left out",
+      "Fixed read-only helper processes of the IDE extensions and the desktop app showing up as sessions in /list-agents and claude agents and accepting messages that nobody read",
+      "Fixed messages from before a compaction disappearing in fullscreen mode after returning from the agents view, using /tui or resuming a session",
+      "Fixed /code-review skipping some REVIEW.md rules: past 150,000 bytes, in folders with brackets or parentheses in their name, and sometimes in every folder of a large repository",
+      "Fixed /plugin help closing without leaving its list of commands on screen",
+      "Fixed /plugin tag hanging on \"Preparing the tag…\" after an unexpected error, and drawing parts of its report as Markdown",
+      "Fixed Enable, Disable and Clear authentication in /mcp and /plugin going wrong when the MCP server had changed since the screen was drawn",
+      "Fixed /desktop exiting and losing the conversation when transcript saving is off; it also names the launch flags that Claude Desktop won't use",
+      "Fixed the /plugin usage page leaving out a plugin's skills: it now lists them and counts their context cost as the skill listing does",
+      "Fixed Ctrl+R starting a prompt history search behind an open slash-command screen while Claude is working, outside fullscreen mode",
+      "Fixed --model default failing on Amazon Bedrock (Mantle) in headless runs when the newest Opus model is not enabled",
+      "Fixed Claude Code in a VS Code terminal staying disconnected from the editor after a window reload, and no longer hearing of new editor errors after a reload or /clear",
+      "Fixed Ctrl+C twice exiting Claude Code from the thinking mode picker instead of closing the picker",
+      "Fixed missing spend limit warnings, and the missing limit in /usage, for people who sign in to the Claude apps gateway of an Enterprise Admin Console organization",
+      "Fixed /plugin not telling you when turning off computer use could not be saved",
+      "Fixed removing a marketplace in /plugin turning off its plugins when the removal was refused, or uninstalling a plugin that the confirmation didn't list",
+      "Fixed a crash when giving up a search in the transcript view (ctrl+o) that began deep in a long message",
+      "Improved the file shown when you click a path: it scrolls to the end, ctrl+x tab lets you scroll and close it by keyboard, and paths in replies are underlined only where it can open",
+      "Improved plugins installed by claude plugin install in another terminal or by a SessionStart hook: an open session can now load them without /reload-plugins",
+      "Improved key hints in many dialogs: one order and wording, and the first Ctrl+C says what a second one does",
+      "Self-hosted runner: Changed a session re-opened with nothing to run to be released at --release-idle-session-min if that is sooner; a ready_idle_sessions metric counts such sessions",
+      "Changed claude plugin configure, claude plugin install --config and /plugin install to refuse options for a plugin that your organization blocks",
+      "Changed ← and /background to refuse a session that uses CLAUDE_CODE_OAUTH_TOKEN from your shell when your saved login belongs to another organization",
+      "[VSCode] Added a View button to the notification for a session that waits behind another one in the same panel",
+      "[VSCode] Fixed the session survey losing a typed note, and thanking you for it, when sending fails",
+      "[VSCode] Fixed many cases of permission cards, the message box, diff icons and dialogs such as MCP servers and Manage plugins ignoring a key or a click",
+      "[VSCode] Fixed errors about a missing sign-in to your organization's gateway suggesting /login, which doesn't start it in the panel, and added \"Try again\" when organization settings can't load"
+    ],
+    "features_ko": [
+      "모드의 패널에 overflowY=\"scroll\" 추가, ui.key에서 바인딩되지 않은 코드, 실행 중인 Progress를 위한 스피너, 모드의 Markdown에서 클릭 가능한 파일 경로 추가",
+      "/plugin install <git 주소>를 터미널에 추가: git@, https:// 또는 owner/repo 주소를 입력하거나 붙여넣어 플러그인을 설치하고 즉시 사용할 수 있습니다.",
+      "모드를 위한 사진 카드 추가: 터미널에서 버튼이 Box 및 Image 요소를 하나의 컨트롤로 가질 수 있습니다.",
+      "후크가 수신하는 MCP 서버 세부정보에 built_in 추가: Claude Desktop은 자체 서버에 설정하며, 일부는 명령을 실행하거나 컴퓨터를 제어합니다.",
+      "Desktop, 클라우드 및 원격 제어 세션에서 실행 중인 기술에 대해 \"백그라운드에서 실행\" 추가, 서드파티 제공업체에서는 제외; frontmatter에서 background: false는 대화에 유지합니다.",
+      "/loop 및 세션 전용 예약 작업이 여전히 열려 있는 세션을 포크한 후 두 번 실행되는 문제 수정",
+      "자체 호스팅 러너: git이 --push-outcome-on-release 하에 푸시된 브랜치를 거부할 때 재개된 세션이 브랜치를 받지 못하는 문제 수정, 로컬 브랜치에 푸시되지 않은 커밋이 없는 경우 제외",
+      "/diff가 git의 color.ui 또는 color.diff가 항상일 때 파일 변경 대신 \"No diff content\"를 표시하는 문제 수정",
+      "외부 편집기(Ctrl+G)가 열려 있거나 Claude Code가 일시 중지된(Ctrl+Z) 동안 음성 받아쓰기가 계속 켜져 있는 문제 수정",
+      "--allowedTools 또는 --tools가 오래된 도구 이름이나 빈 *을 포함할 때 실행이 중지되고, 종료 시 출력되는 재개 명령이 일부 목록에 대해 거부되는 문제 수정 (2.1.333의 회귀)",
+      "Anthropic의 Enterprise Admin Console에서 관리되는 조직의 Amazon Bedrock 프록시에 /login 후 메시지가 거부되는 문제 수정: 이제 Claude Code가 대화로 다시 시작할 수 있습니다.",
+      "/feedback, /bug 및 /share가 \"보고서 제출 중…\" 상태에서 멈추고 보고서를 생성할 수 없을 때 입력한 내용을 잃어버리는 문제 수정",
+      "Windows: Git Bash에서 긴 Bash 명령이 잘리는 문제 수정, Bedrock, Vertex, Foundry, 게이트웨이 로그인 및 텔레메트리 꺼짐 상태에서 오류 노트 및 temp 폴더로 cd 개선",
+      "/feedback이 답변 클릭을 무시하고, 너무 큰 전사 전송을 제안하며, 선택한 항목이 누락되었을 때 알리지 않는 문제 수정",
+      "IDE 확장 및 데스크톱 앱의 읽기 전용 헬퍼 프로세스가 /list-agents 및 claude agents에서 세션으로 나타나고 아무도 읽지 않은 메시지를 수신하는 문제 수정",
+      "에이전트 보기에서 돌아온 후 전체 화면 모드에서 압축 이전의 메시지가 사라지는 문제 수정, /tui 사용 또는 세션 재개 시",
+      "/code-review가 일부 REVIEW.md 규칙을 건너뛰는 문제 수정: 150,000 바이트 초과, 이름에 괄호가 있는 폴더에서, 그리고 때때로 대형 리포지토리의 모든 폴더에서",
+      "/plugin help가 명령 목록을 화면에 남기지 않고 닫히는 문제 수정",
+      "/plugin tag가 예기치 않은 오류 후 \"태그 준비 중…\"에서 멈추고 보고서의 일부를 Markdown으로 그리는 문제 수정",
+      "/mcp 및 /plugin에서 Enable, Disable 및 Clear 인증이 화면이 그려진 이후 MCP 서버가 변경되었을 때 잘못되는 문제 수정",
+      "/desktop가 종료되고 대화를 잃어버리는 문제 수정, 전사 저장이 꺼져 있을 때; 또한 Claude Desktop이 사용하지 않을 런치 플래그를 명명합니다.",
+      "/plugin 사용 페이지가 플러그인의 기술을 누락하는 문제 수정: 이제 기술을 나열하고 기술 목록과 같이 컨텍스트 비용을 계산합니다.",
+      "Ctrl+R이 Claude가 작업 중일 때 열린 슬래시 명령 화면 뒤에서 프롬프트 기록 검색을 시작하는 문제 수정, 전체 화면 모드 외부에서",
+      "--model default가 최신 Opus 모델이 활성화되지 않은 경우 Amazon Bedrock (Mantle)에서 헤드리스 실행 시 실패하는 문제 수정",
+      "VS Code 터미널에서 Claude Code가 창을 새로 고침한 후 편집기와 연결이 끊어지는 문제 수정, 새 편집기 오류를 더 이상 듣지 않음",
+      "Ctrl+C를 두 번 눌러 생각 모드 선택기에서 Claude Code가 종료되는 대신 선택기를 닫는 문제 수정",
+      "Enterprise Admin Console 조직의 Claude 앱 게이트웨이에 로그인하는 사람들을 위한 지출 한도 경고 누락 및 /usage에서 한도 누락 문제 수정",
+      "/plugin이 컴퓨터 사용을 끌 수 없을 때 알리지 않는 문제 수정",
+      "/plugin에서 마켓플레이스를 제거할 때 제거가 거부되면 플러그인이 꺼지거나 확인 목록에 없는 플러그인을 제거하는 문제 수정",
+      "긴 메시지 깊숙이 시작된 전사 보기에서 검색을 포기할 때 충돌하는 문제 수정 (ctrl+o)",
+      "경로를 클릭할 때 표시되는 파일 개선: 끝으로 스크롤되고, ctrl+x 탭으로 스크롤 및 키보드로 닫을 수 있으며, 응답의 경로는 열 수 있는 곳에만 밑줄이 표시됩니다.",
+      "다른 터미널에서 claude plugin install로 설치한 플러그인 또는 SessionStart 훅으로 설치한 플러그인 개선: 열린 세션이 이제 /reload-plugins 없이도 이를 로드할 수 있습니다.",
+      "많은 대화상자에서 키 힌트 개선: 하나의 순서와 문구, 첫 번째 Ctrl+C는 두 번째가 하는 일을 설명합니다.",
+      "자체 호스팅 러너: 실행할 것이 없는 세션을 --release-idle-session-min에서 더 빠르게 해제되도록 변경했습니다; ready_idle_sessions 메트릭이 이러한 세션을 계산합니다.",
+      "claude plugin configure, claude plugin install --config 및 /plugin install을 변경하여 귀하의 조직이 차단한 플러그인에 대한 옵션을 거부하도록 했습니다.",
+      "← 및 /background를 변경하여 귀하의 저장된 로그인 정보가 다른 조직에 속할 때 귀하의 셸에서 CLAUDE_CODE_OAUTH_TOKEN을 사용하는 세션을 거부하도록 했습니다.",
+      "[VSCode] 같은 패널에서 다른 세션 뒤에서 대기하는 세션에 대한 알림에 보기 버튼을 추가했습니다.",
+      "[VSCode] 세션 설문조사에서 입력한 메모가 전송 실패 시 사라지는 문제를 수정하고, 이에 대해 감사의 메시지를 추가했습니다.",
+      "[VSCode] 권한 카드, 메시지 상자, diff 아이콘 및 MCP 서버 및 플러그인 관리와 같은 대화상자가 키 또는 클릭을 무시하는 여러 경우를 수정했습니다.",
+      "[VSCode] 패널에서 시작하지 않는 /login을 제안하는 조직의 게이트웨이에 로그인하지 않은 오류를 수정하고, 조직 설정을 로드할 수 없을 때 \"다시 시도\"를 추가했습니다."
+    ]
+  },
+  {
     "version": "2.1.336",
     "date": "2026-12-03",
     "commands": [
