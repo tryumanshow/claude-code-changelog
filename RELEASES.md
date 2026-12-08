@@ -1,9 +1,10 @@
 # Claude Code Changelog Dashboard
 
-> Checked daily at 06:00 KST | Last updated: 2026-12-05 02:50 UTC
+> Checked daily at 06:00 KST | Last updated: 2026-12-08 07:02 UTC
 
 | 버전 | 날짜 | 추가된 커맨드/약어 | 주요 기능 |
 |------|------|-------------------|----------|
+| **v2.1.339** | 2026-12-07 | — | Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry / Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to ... |
 | **v2.1.337** | 2026-12-04 | — | Added overflowY="scroll" for a mod's pane, unbound chords in ui.key, a spinner for a running Progress, and clickable file paths in a mod's Markdown / Added /plugin install <git address> in the term... |
 | **v2.1.336** | 2026-12-03 | — | Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console / Added sup... |
 | **v2.1.335** | 2026-12-03 | `--web`, `/access` | Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans / Added Tab completion for /model, /effort, /mcp, /advisor, /tui and /color argument... |
@@ -83,7 +84,6 @@
 | **v2.1.247** | 2026-08-26 | — | Added the SendFeedback tool: when something goes wrong in a session, Claude can draft a feedback report for you to review and send from /feedback (turn off with the feedbackDrafts setting) / Added ... |
 | **v2.1.246** | 2026-08-25 | — | Added a startup warning for Bash allow rules with a wildcard before the subcommand (e.g. Bash(git * main)), since they also match options inserted before the subcommand / Added an Auto mode tab to ... |
 | **v2.1.245** | 2026-08-25 | — | Fixed a crash on startup on Linux distributions that ship glibc 2.44 (for example Arch Linux, CachyOS and Fedora Rawhide) |
-| **v2.1.243** | 2026-08-24 | — | Added a Loops breakdown to /usage: per-loop run count, total tokens, tokens per run, and last run, so runaway or chatty /loop tasks are easy to spot / Added modelPicker setting: curate the /model p... |
 
 ---
 

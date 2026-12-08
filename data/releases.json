@@ -1,5 +1,189 @@
 [
   {
+    "version": "2.1.339",
+    "date": "2026-12-07",
+    "commands": [
+      {
+        "name": "/model",
+        "context": "improved",
+        "summary": "Added Haiku 5.5 to `/model` on Bedrock, Vertex and Foundry"
+      },
+      {
+        "name": "/background",
+        "context": "improved",
+        "summary": "Added Remote Control, `/background` and `/fork` to Code Mode"
+      },
+      {
+        "name": "/fork",
+        "context": "improved",
+        "summary": "Added Remote Control, `/background` and `/fork` to Code Mode"
+      },
+      {
+        "name": "/btw",
+        "context": "fixed",
+        "summary": "Fixed `/btw` after a break making your next message pay for the whole conversati"
+      },
+      {
+        "name": "Ctrl+C",
+        "context": "fixed",
+        "summary": "Fixed Ctrl+C and Ctrl+D doing nothing at permission prompts, in MCP server forms"
+      },
+      {
+        "name": "Ctrl+D",
+        "context": "fixed",
+        "summary": "Fixed Ctrl+C and Ctrl+D doing nothing at permission prompts, in MCP server forms"
+      },
+      {
+        "name": "Ctrl+B",
+        "context": "fixed",
+        "summary": "Fixed Ctrl+B not moving a command to the background when pressed in the command'"
+      },
+      {
+        "name": "--settings",
+        "context": "fixed",
+        "summary": "Fixed `~` not being expanded in some flags written with `=`, such as `--settings"
+      },
+      {
+        "name": "--debug-file",
+        "context": "fixed",
+        "summary": "Fixed `~` not being expanded in some flags written with `=`, such as `--settings"
+      },
+      {
+        "name": "/add-dir",
+        "context": "fixed",
+        "summary": "Fixed `/add-dir`, `/cd` and `/export` not accepting a quoted or dragged-in path"
+      },
+      {
+        "name": "/cd",
+        "context": "fixed",
+        "summary": "Fixed `/add-dir`, `/cd` and `/export` not accepting a quoted or dragged-in path"
+      },
+      {
+        "name": "/export",
+        "context": "fixed",
+        "summary": "Fixed `/add-dir`, `/cd` and `/export` not accepting a quoted or dragged-in path"
+      },
+      {
+        "name": "/code-review",
+        "context": "fixed",
+        "summary": "Fixed `/code-review` showing \"Invalid tool parameters\" instead of accepting its "
+      },
+      {
+        "name": "/goal",
+        "context": "fixed",
+        "summary": "Remote Control: Fixed the goal set with `/goal` not showing when you follow a se"
+      },
+      {
+        "name": "--bg",
+        "context": "fixed",
+        "summary": "Fixed `claude --bg` crashing on Windows when stdin is a named pipe that nothing "
+      },
+      {
+        "name": "Ctrl+S",
+        "context": "improved",
+        "summary": "Changed permission prompts and questions to wait while you have an unsent messag"
+      },
+      {
+        "name": "/plugin",
+        "context": "improved",
+        "summary": "Changed `/plugin install <name>@<marketplace>` to install at user scope right aw"
+      },
+      {
+        "name": "/reload-plugins",
+        "context": "improved",
+        "summary": "Changed open sessions to load newly installed plugins on their own, instead of a"
+      },
+      {
+        "name": "--trust-workspace",
+        "context": "improved",
+        "summary": "Self-hosted runner: Changed (breaking) `--trust-workspace false`: before you upd"
+      },
+      {
+        "name": "--proxy-authorization-",
+        "context": "improved",
+        "summary": "Self-hosted runner: Changed how HTTP hooks are sent with `--proxy-authorization-"
+      },
+      {
+        "name": "Ctrl+F",
+        "context": "improved",
+        "summary": "[VSCode] Added Find to the chat in the new look, with Ctrl+F (Cmd+F on macOS)"
+      },
+      {
+        "name": "/clear",
+        "context": "fixed",
+        "summary": "[VSCode] Fixed background agents that keep running after `/clear` filling the ne"
+      },
+      {
+        "name": "Alt+Y",
+        "context": "improved",
+        "summary": "[VSCode] Changed the shortcut that focuses Claude to work from the terminal too."
+      },
+      {
+        "name": "/effort",
+        "context": "improved",
+        "summary": "[VSCode] Changed `/effort` without a level to open the model picker, which has t"
+      }
+    ],
+    "features": [
+      "Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry",
+      "Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy",
+      "Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1 to turn the dialog off (anthropics/claude-code#113656)",
+      "Added Remote Control, /background and /fork to Code Mode",
+      "Added View live output to running commands in Remote Control sessions",
+      "Added a warning that auto mode's built-in safety check is ending, in sessions that connect to Anthropic directly or through a gateway and don't get the server-side check that replaces it",
+      "Added a warning about what will change for hooks that edit tool input after auto mode's built-in safety check ends, for sessions that connect to Anthropic directly or through a gateway",
+      "Mods: Added messages, tools and a from option to $.model.complete and $.model.stream; from continues a conversation from its cached prefix",
+      "Self-hosted runner: Added a startup warning when the host config can't be copied; fix the cause before you next update",
+      "Fixed /btw after a break making your next message pay for the whole conversation again; it now follows promptCacheTtl, not subagentPromptCacheTtl",
+      "Fixed Ctrl+C and Ctrl+D doing nothing at permission prompts, in MCP server forms and in claude setup-token: pressed twice, they now cancel or exit",
+      "Fixed Ctrl+B not moving a command to the background when pressed in the command's first seconds",
+      "Fixed ~ not being expanded in some flags written with =, such as --settings=~/settings.json and --debug-file=~/debug.log",
+      "Fixed /add-dir, /cd and /export not accepting a quoted or dragged-in path",
+      "Fixed /code-review showing \"Invalid tool parameters\" instead of accepting its findings when one had a label that was too long",
+      "Remote Control: Fixed Changes and Create PR using the default branch instead of the branch the session's worktree was made from",
+      "Remote Control: Fixed the goal set with /goal not showing when you follow a session on claude.ai/code",
+      "Fixed claude --bg crashing on Windows when stdin is a named pipe that nothing has connected to; -p now warns there, and stream-json input exits with an error",
+      "Changed permission prompts and questions to wait while you have an unsent message: send, clear or stash it (Ctrl+S) to answer",
+      "Changed /plugin install <name>@<marketplace> to install at user scope right away when you type it, instead of opening the details screen",
+      "Changed open sessions to load newly installed plugins on their own, instead of asking or waiting for /reload-plugins",
+      "Self-hosted runner: Changed (breaking) --trust-workspace false: before you update, put the allow rules, folders (full paths), sandbox hosts and model that sessions need in the host's settings.json",
+      "Self-hosted runner: Changed how HTTP hooks are sent with --proxy-authorization-* and the Bash sandbox on; list each hook's host in sandbox.network.allowedDomains",
+      "[VSCode] Added Find to the chat in the new look, with Ctrl+F (Cmd+F on macOS)",
+      "[VSCode] Fixed background agents that keep running after /clear filling the new chat with their steps and missing from the agent map",
+      "[VSCode] Changed the shortcut that focuses Claude to work from the terminal too. On Windows, programs in the terminal no longer receive Alt+Y",
+      "[VSCode] Changed /effort without a level to open the model picker, which has the Effort slider"
+    ],
+    "features_ko": [
+      "Bedrock, Vertex 및 Foundry의 /model에 Haiku 5.5 추가",
+      "대화가 시작된 계정이나 조직과 다른 계정으로 계속될 때 터미널에 프롬프트 추가, 종료, 로그인 변경 또는 복사본에서 계속하기 옵션 포함",
+      "\"이 세션은 다른 계정에 속합니다\" 대화 상자에 \"다시 묻지 않기\" 선택 추가, 대화 상자를 끄기 위한 CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1 추가 (anthropics/claude-code#113656)",
+      "Code Mode에 Remote Control, /background 및 /fork 추가",
+      "Remote Control 세션에서 실행 중인 명령의 실시간 출력 보기 추가",
+      "자동 모드의 내장 안전 검사 종료에 대한 경고 추가, Anthropic에 직접 연결되거나 게이트웨이를 통해 연결되는 세션에서 서버 측 검사를 받지 않음",
+      "자동 모드의 내장 안전 검사 종료 후 도구 입력을 편집하는 후크에 대한 변경 사항 경고 추가, Anthropic에 직접 연결되거나 게이트웨이를 통해 연결되는 세션에서",
+      "Mods: $.model.complete 및 $.model.stream에 메시지, 도구 및 from 옵션 추가; from은 캐시된 접두사에서 대화를 계속함",
+      "자체 호스팅 러너: 호스트 구성을 복사할 수 없을 때 시작 경고 추가; 다음 업데이트 전에 원인을 수정하세요",
+      "/btw가 중단 후 다음 메시지가 전체 대화에 대해 다시 비용을 지불하게 만드는 문제 수정; 이제 subagentPromptCacheTtl이 아닌 promptCacheTtl을 따름",
+      "권한 프롬프트에서 Ctrl+C 및 Ctrl+D가 아무것도 하지 않는 문제 수정, MCP 서버 양식 및 claude setup-token에서 두 번 누르면 이제 취소하거나 종료됨",
+      "명령의 첫 몇 초에 Ctrl+B가 명령을 백그라운드로 이동하지 않는 문제 수정",
+      "=로 작성된 일부 플래그에서 ~가 확장되지 않는 문제 수정, 예: --settings=~/settings.json 및 --debug-file=~/debug.log",
+      "/add-dir, /cd 및 /export가 인용된 경로나 드래그된 경로를 수용하지 않는 문제 수정",
+      "/code-review가 라벨이 너무 긴 경우 발견 사항을 수용하는 대신 \"유효하지 않은 도구 매개변수\"를 표시하는 문제 수정",
+      "Remote Control: 변경 사항 및 PR 생성이 세션의 작업 트리에서 생성된 브랜치 대신 기본 브랜치를 사용하는 문제 수정",
+      "Remote Control: /goal로 설정한 목표가 claude.ai/code에서 세션을 따를 때 표시되지 않는 문제 수정",
+      "claude --bg가 stdin이 아무것도 연결되지 않은 명명된 파이프일 때 Windows에서 충돌하는 문제 수정; -p가 이제 그곳에서 경고하고 stream-json 입력이 오류와 함께 종료됨",
+      "권한 프롬프트와 질문이 전송되지 않은 메시지가 있을 때 대기하도록 변경: 답변하려면 전송, 지우기 또는 저장(Ctrl+S)하세요",
+      "/plugin install <name>@<marketplace>를 입력할 때 사용자 범위에서 즉시 설치하도록 변경, 세부 정보 화면을 여는 대신",
+      "열려 있는 세션이 새로 설치된 플러그인을 스스로 로드하도록 변경, /reload-plugins를 요청하거나 기다리지 않음",
+      "자체 호스팅 러너: (파괴적 변경) --trust-workspace false 변경: 업데이트 전에 허용 규칙, 폴더(전체 경로), 샌드박스 호스트 및 세션에 필요한 모델을 호스트의 settings.json에 넣으세요",
+      "자체 호스팅 러너: --proxy-authorization-* 및 Bash 샌드박스에서 HTTP 후크 전송 방식 변경; 각 후크의 호스트를 sandbox.network.allowedDomains에 나열하세요",
+      "[VSCode] 새로운 모습의 채팅에 Ctrl+F (macOS에서는 Cmd+F)로 찾기 추가",
+      "[VSCode] /clear 후에도 계속 실행되는 백그라운드 에이전트가 새로운 채팅을 그들의 단계로 채우고 에이전트 맵에서 누락되는 문제 수정",
+      "[VSCode] Claude에 초점을 맞추는 단축키가 터미널에서도 작동하도록 변경. Windows에서는 터미널의 프로그램이 더 이상 Alt+Y를 받지 않음",
+      "[VSCode] 레벨 없이 /effort가 모델 선택기를 열도록 변경, Effort 슬라이더가 포함됨"
+    ]
+  },
+  {
     "version": "2.1.337",
     "date": "2026-12-04",
     "commands": [
