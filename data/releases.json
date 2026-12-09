@@ -1,5 +1,120 @@
 [
   {
+    "version": "2.1.340",
+    "date": "2026-12-08",
+    "commands": [
+      {
+        "name": "/login",
+        "context": "improved",
+        "summary": "Added Google sign-in in `/login` for organizations that use Vertex AI and are ma"
+      },
+      {
+        "name": "/clear",
+        "context": "fixed",
+        "summary": "Fixed artifacts that couldn't be published after `/clear`, a rewind or a fork, c"
+      },
+      {
+        "name": "/goal",
+        "context": "fixed",
+        "summary": "Fixed `/goal clear` doing nothing in the desktop app while Claude is working"
+      },
+      {
+        "name": "--all",
+        "context": "fixed",
+        "summary": "Fixed `claude respawn --all` repeating shell commands that had already run, and "
+      },
+      {
+        "name": "Ctrl+C",
+        "context": "fixed",
+        "summary": "Fixed Ctrl+C and Ctrl+D doing nothing at some prompts, such as the ones about Ch"
+      },
+      {
+        "name": "Ctrl+D",
+        "context": "fixed",
+        "summary": "Fixed Ctrl+C and Ctrl+D doing nothing at some prompts, such as the ones about Ch"
+      },
+      {
+        "name": "/logout",
+        "context": "fixed",
+        "summary": "Fixed `/logout` not being available on Bedrock, Vertex and Foundry in organizati"
+      },
+      {
+        "name": "--inspect",
+        "context": "fixed",
+        "summary": "Fixed Claude Code not starting when `NODE_OPTIONS` has `--inspect` in it"
+      },
+      {
+        "name": "/config",
+        "context": "improved",
+        "summary": "Changed computer use on macOS 15 or later to work in the background, so you can "
+      },
+      {
+        "name": "/status",
+        "context": "improved",
+        "summary": "Changed skills, commands, and agents from a project or plugin to not load if the"
+      },
+      {
+        "name": "--debug-dir",
+        "context": "improved",
+        "summary": "Self-hosted runner: Changed the orchestrator to delete the files it wrote to `--"
+      },
+      {
+        "name": "/output-style",
+        "context": "fixed",
+        "summary": "[Claude Code on the web] Fixed `/output-style` being refused in cloud and Remote"
+      },
+      {
+        "name": "/teleport",
+        "context": "fixed",
+        "summary": "[Remote Control] Fixed Open in Terminal and `/teleport` sometimes giving you a c"
+      }
+    ],
+    "features": [
+      "Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization",
+      "Added Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials",
+      "Added warnings when a plugin that your organization set up can't be installed, and when claude -p can't save its transcript",
+      "Gateway: Added managed.require_loaded_settings, which refuses requests from people whose Claude Code hasn't loaded your organization's settings",
+      "Gateway: Added sign-ins, and each request's IP address and user agent, to the audit events",
+      "Gateway: Added startup warnings for four settings that Claude Desktop stops accepting on December 17, 2026, such as chatTabEnabled",
+      "Fixed artifacts that couldn't be published after /clear, a rewind or a fork, couldn't be opened after switching accounts, or were wrongly reported as missing",
+      "Fixed /goal clear doing nothing in the desktop app while Claude is working",
+      "Fixed claude respawn --all repeating shell commands that had already run, and leaving finished background sessions on the old version after an update",
+      "Fixed Ctrl+C and Ctrl+D doing nothing at some prompts, such as the ones about Chrome and Remote Control",
+      "Fixed /logout not being available on Bedrock, Vertex and Foundry in organizations managed in Anthropic's Enterprise Admin Console",
+      "Fixed Claude Code not starting when NODE_OPTIONS has --inspect in it",
+      "Remote Control: Fixed messages being lost when Claude Code closed or restarted before Claude had read them",
+      "Windows: Fixed tools of local Python MCP servers hanging when they start another program, such as Git",
+      "Windows: Fixed commands that hang or keep running after you stop them, on an unreachable network drive or over SSH",
+      "Changed computer use on macOS 15 or later to work in the background, so you can keep using your Mac; to go back, change \"How Claude uses the apps you allow\" in /config",
+      "Changed skills, commands, and agents from a project or plugin to not load if the frontmatter at the top of their file is over 64 KB; /status names the file",
+      "Self-hosted runner: Changed the orchestrator to delete the files it wrote to --debug-dir when it exits",
+      "[Claude Code on the web] Fixed /output-style being refused in cloud and Remote Control sessions",
+      "[Remote Control] Fixed Open in Terminal and /teleport sometimes giving you a command that opens an empty session"
+    ],
+    "features_ko": [
+      "관리 설정에 lockedEffortLevel을 추가하여 관리자가 조직의 노력 수준을 잠글 수 있게 되었습니다.",
+      "Vertex AI를 사용하고 Anthropic의 Enterprise Admin Console에서 관리되는 조직을 위해 /login에 Google 로그인 추가; 자신의 gcloud 자격 증명 대신 사용됩니다.",
+      "조직에서 설정한 플러그인을 설치할 수 없을 때와 claude -p가 전사를 저장할 수 없을 때 경고 추가.",
+      "Gateway: managed.require_loaded_settings를 추가하여 Claude Code가 조직의 설정을 로드하지 않은 사람의 요청을 거부합니다.",
+      "Gateway: 감사 이벤트에 로그인 및 각 요청의 IP 주소와 사용자 에이전트 추가.",
+      "Gateway: Claude Desktop이 2026년 12월 17일부터 수용을 중단하는 네 가지 설정에 대한 시작 경고 추가, 예: chatTabEnabled.",
+      "게시할 수 없었던 아티팩트 수정: /clear, 되감기 또는 포크 후 열 수 없거나 계정을 전환한 후 잘못 보고된 경우.",
+      "Claude가 작동 중일 때 데스크탑 앱에서 /goal clear가 아무것도 하지 않는 문제 수정.",
+      "claude respawn --all이 이미 실행된 셸 명령을 반복하고 업데이트 후 이전 버전에서 완료된 백그라운드 세션을 남기는 문제 수정.",
+      "일부 프롬프트에서 Ctrl+C와 Ctrl+D가 작동하지 않는 문제 수정, 예: Chrome 및 원격 제어에 대한 프롬프트.",
+      "/logout이 Anthropic의 Enterprise Admin Console에서 관리되는 조직의 Bedrock, Vertex 및 Foundry에서 사용할 수 없는 문제 수정.",
+      "NODE_OPTIONS에 --inspect가 포함된 경우 Claude Code가 시작되지 않는 문제 수정.",
+      "원격 제어: Claude가 메시지를 읽기 전에 Claude Code가 닫히거나 재시작될 때 메시지가 손실되는 문제 수정.",
+      "Windows: 로컬 Python MCP 서버의 도구가 다른 프로그램(예: Git)을 시작할 때 멈추는 문제 수정.",
+      "Windows: 도달할 수 없는 네트워크 드라이브 또는 SSH에서 중지한 후에도 계속 실행되거나 멈추는 명령 수정.",
+      "macOS 15 이상에서 컴퓨터 사용을 백그라운드에서 작동하도록 변경하여 Mac을 계속 사용할 수 있게 함; 돌아가려면 /config에서 'Claude가 허용하는 앱 사용 방법'을 변경.",
+      "프로젝트 또는 플러그인에서 파일 상단의 frontmatter가 64 KB를 초과할 경우 기술, 명령 및 에이전트가 로드되지 않도록 변경; /status가 파일 이름을 지정.",
+      "자체 호스팅 러너: 종료 시 --debug-dir에 쓴 파일을 삭제하도록 오케스트레이터 변경.",
+      "[웹의 Claude Code] 클라우드 및 원격 제어 세션에서 /output-style이 거부되는 문제 수정.",
+      "[원격 제어] 터미널에서 열기 및 /teleport가 때때로 빈 세션을 여는 명령을 제공하는 문제 수정."
+    ]
+  },
+  {
     "version": "2.1.339",
     "date": "2026-12-07",
     "commands": [
@@ -4580,7 +4695,7 @@
       {
         "name": "--add-dir",
         "context": "improved",
-        "summary": "Changed `--add-dir` directories to register plugin marketplaces only once that d"
+        "summary": "Changed `--add-dir` directories to contribute `extraKnownMarketplaces`, and in i"
       },
       {
         "name": "/cd",
@@ -4640,7 +4755,7 @@
       "Improved the /model picker: older models are now grouped under a \"More models\" row instead of being listed after the current ones",
       "Improved /context at the terminal so the table Claude reads stays short: each list keeps its 10 largest rows, and MCP tools that load on demand share one row per server until they're called",
       "Improved /usage in cloud sessions: it now links to Settings → Usage on claude.ai in a case where plan limits can't be shown",
-      "Changed --add-dir directories to register plugin marketplaces only once that directory's own trust dialog has been accepted",
+      "Changed --add-dir directories to contribute extraKnownMarketplaces, and in interactive sessions enabledPlugins, only once that directory's own trust dialog has been accepted",
       "Changed nested skill loading: with the Bash sandbox on, skills in .claude/skills folders below the starting folder load only if you start Claude Code there or /cd there",
       "Changed self-paced /loop to end when a turn finishes without rescheduling, instead of scheduling a fallback wakeup; set CLAUDE_CODE_LOOP_KEEPALIVE=1 to keep the old behavior",
       "Updated /claude-api managed-agents-onboard templates to match the Claude Console: removed Performance tuner, renamed two, and turned off web search and fetch in five whose prompts don't use them",
@@ -4685,7 +4800,7 @@
       "/model 선택기를 개선했습니다: 이전 모델들이 현재 모델 뒤에 나열되는 대신 \"More models\" 행 아래에 그룹화되었습니다.",
       "터미널에서 /context를 개선하여 Claude가 읽는 테이블이 짧게 유지되도록 했습니다: 각 목록은 최대 10개의 큰 행을 유지하며, 필요에 따라 로드되는 MCP 도구는 호출될 때까지 서버당 한 행을 공유합니다.",
       "클라우드 세션에서 /usage를 개선했습니다: 계획 한계를 표시할 수 없는 경우 claude.ai의 Settings → Usage로 연결됩니다.",
-      "--add-dir 디렉토리를 변경하여 해당 디렉토리의 신뢰 대화 상자가 수락된 경우에만 플러그인 마켓플레이스를 한 번만 등록하도록 했습니다.",
+      "--add-dir 디렉토리를 extraKnownMarketplaces에 기여하도록 변경하고, 대화형 세션에서 enabledPlugins를 해당 디렉토리의 신뢰 대화 상자가 수락된 후 한 번만 활성화.",
       "중첩된 기술 로딩을 변경했습니다: Bash sandbox가 켜져 있을 때, 시작 폴더 아래의 .claude/skills 폴더에 있는 기술은 Claude Code를 그곳에서 시작하거나 /cd를 실행할 때만 로드됩니다.",
       "자율 진행 /loop을 변경하여 턴이 재일정 없이 끝날 때 종료되도록 했습니다; 이전 동작을 유지하려면 CLAUDE_CODE_LOOP_KEEPALIVE=1로 설정하세요.",
       "/claude-api 관리 에이전트 온보드 템플릿을 Claude Console에 맞게 업데이트했습니다: Performance tuner를 제거하고 두 개의 이름을 변경했으며, 프롬프트에서 사용되지 않는 다섯 개의 웹 검색 및 가져오기를 끄었습니다.",
