@@ -1,9 +1,10 @@
 # Claude Code Changelog Dashboard
 
-> Checked daily at 06:00 KST | Last updated: 2026-12-09 05:27 UTC
+> Checked daily at 06:00 KST | Last updated: 2026-12-10 09:20 UTC
 
 | 버전 | 날짜 | 추가된 커맨드/약어 | 주요 기능 |
 |------|------|-------------------|----------|
+| **v2.1.341** | 2026-12-09 | — | Added customHeadersHelper, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token / Fixed claude -p printing a blank line, instead of the error... |
 | **v2.1.340** | 2026-12-08 | — | Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization / Added Google sign-in in /login for organizations that use Vertex AI and are managed in Anth... |
 | **v2.1.339** | 2026-12-07 | — | Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry / Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to ... |
 | **v2.1.337** | 2026-12-04 | — | Added overflowY="scroll" for a mod's pane, unbound chords in ui.key, a spinner for a running Progress, and clickable file paths in a mod's Markdown / Added /plugin install <git address> in the term... |
@@ -83,7 +84,6 @@
 | **v2.1.250** | 2026-08-28 | — | Bug fixes and reliability improvements |
 | **v2.1.248** | 2026-08-27 | `--restricted`, `--client-label` | Added --restricted (or CLAUDE_CODE_RESTRICTED=1): removes the built-in tools that run commands or code and WebFetch (unless named in --tools), keeps file tools inside the working directory, refuses... |
 | **v2.1.247** | 2026-08-26 | — | Added the SendFeedback tool: when something goes wrong in a session, Claude can draft a feedback report for you to review and send from /feedback (turn off with the feedbackDrafts setting) / Added ... |
-| **v2.1.246** | 2026-08-25 | — | Added a startup warning for Bash allow rules with a wildcard before the subcommand (e.g. Bash(git * main)), since they also match options inserted before the subcommand / Added an Auto mode tab to ... |
 
 ---
 

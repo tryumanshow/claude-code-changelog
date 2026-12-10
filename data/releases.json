@@ -1,5 +1,130 @@
 [
   {
+    "version": "2.1.341",
+    "date": "2026-12-09",
+    "commands": [
+      {
+        "name": "/compact",
+        "context": "improved",
+        "summary": "Improved compaction speed: `/compact`, auto-compact and `/rewind` now write the "
+      },
+      {
+        "name": "/model",
+        "context": "fixed",
+        "summary": "Fixed `/model` and `/fast` sometimes saying that fast mode is on when it isn't"
+      },
+      {
+        "name": "/fast",
+        "context": "fixed",
+        "summary": "Fixed `/model` and `/fast` sometimes saying that fast mode is on when it isn't"
+      },
+      {
+        "name": "/status",
+        "context": "fixed",
+        "summary": "Fixed `claude doctor`, `claude update`, `/status` and plugin installs hanging fo"
+      },
+      {
+        "name": "/effort",
+        "context": "fixed",
+        "summary": "Fixed the agents view forgetting your `/model`, `/effort` and `/fast` choices fo"
+      },
+      {
+        "name": "--teleport",
+        "context": "fixed",
+        "summary": "Fixed `claude --teleport` not accepting session links, and `/teleport` asking yo"
+      },
+      {
+        "name": "/teleport",
+        "context": "fixed",
+        "summary": "Fixed `claude --teleport` not accepting session links, and `/teleport` asking yo"
+      },
+      {
+        "name": "/code-review",
+        "context": "fixed",
+        "summary": "Fixed `/code-review` not following a repository's REVIEW.md in cloud sessions"
+      },
+      {
+        "name": "/rewind",
+        "context": "improved",
+        "summary": "Improved compaction speed: `/compact`, auto-compact and `/rewind` now write the "
+      },
+      {
+        "name": "--allow-account-switch",
+        "context": "improved",
+        "summary": "Changed `claude -p` to stop before continuing another account's or API key's ses"
+      },
+      {
+        "name": "--callback-port",
+        "context": "improved",
+        "summary": "Changed how MCP sign-in picks its local port: if your provider accepts only one "
+      },
+      {
+        "name": "--health-host",
+        "context": "improved",
+        "summary": "Self-hosted runner: Added `--health-host 127.0.0.1`, a `/readyz` page on the orc"
+      },
+      {
+        "name": "--session-args-file",
+        "context": "improved",
+        "summary": "Self-hosted runner: Changed how sessions with very long tool lists start: a wrap"
+      },
+      {
+        "name": "--sdk-url",
+        "context": "improved",
+        "summary": "Self-hosted runner: Changed how sessions with very long tool lists start: a wrap"
+      },
+      {
+        "name": "/goal",
+        "context": "fixed",
+        "summary": "[Claude Code on the web] Fixed the working indicator and Stop button disappearin"
+      }
+    ],
+    "features": [
+      "Added customHeadersHelper, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token",
+      "Fixed claude -p printing a blank line, instead of the error, when a built-in command such as /compact fails",
+      "Fixed /model and /fast sometimes saying that fast mode is on when it isn't",
+      "Fixed claude doctor, claude update, /status and plugin installs hanging for up to 10 minutes when npm or git doesn't respond",
+      "Fixed the agents view forgetting your /model, /effort and /fast choices for new sessions after an update",
+      "Fixed claude --teleport not accepting session links, and /teleport asking you to sign in again when it didn't need to",
+      "Fixed /code-review not following a repository's REVIEW.md in cloud sessions",
+      "Remote Control: Fixed the connection ending after one refused request, and Claude starting again by itself after you press Stop all tasks",
+      "Remote Control: Fixed session titles changing after a reconnect, and new names not reaching VS Code or the Claude apps",
+      "Remote Control: Fixed phones and the web not telling you when a safeguard switched the conversation to another model",
+      "Windows: Fixed commands that Claude runs continuing after you quit the app, and background commands after you rewind",
+      "Windows: Fixed folders that you trusted in VS Code being asked about again in a terminal, and the other way round",
+      "Improved compaction speed: /compact, auto-compact and /rewind now write the summary directly, without a draft first",
+      "Changed claude -p to stop before continuing another account's or API key's session (rolling out). --allow-account-switch or CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1 lets it continue",
+      "Changed how MCP sign-in picks its local port: if your provider accepts only one port, set it with --callback-port",
+      "Gateway: Changed the gateway to start with a warning, instead of not starting, when a desktop setting is one that Claude Desktop has removed",
+      "Windows: Changed Bash to refuse most commands whose backslashes a PreToolUse hook doubled. Remove such a hook: since 2.1.340 it isn't needed, and it can make rm delete the wrong files",
+      "Self-hosted runner: Added --health-host 127.0.0.1, a /readyz page on the orchestrator, and metrics for refused model requests and for how sessions are released",
+      "Self-hosted runner: Changed how sessions with very long tool lists start: a wrapper script must pass on --session-args-file, --sdk-url and CLAUDE_CONFIG_DIR, and start this version or newer",
+      "[Claude Code on the web] Fixed the working indicator and Stop button disappearing after you set a goal with /goal"
+    ],
+    "features_ko": [
+      "HTTP 헤더를 모델 요청에 추가하는 명령을 위한 설정인 customHeadersHelper를 추가했습니다. 이는 단기 토큰이 필요한 게이트웨이용입니다.",
+      "내장 명령인 /compact가 실패할 때 claude -p가 오류 대신 빈 줄을 출력하는 문제를 수정했습니다.",
+      "때때로 /model과 /fast가 빠른 모드가 활성화되어 있다고 잘못 표시되는 문제를 수정했습니다.",
+      "npm 또는 git이 응답하지 않을 때 claude doctor, claude update, /status 및 플러그인 설치가 최대 10분 동안 멈추는 문제를 수정했습니다.",
+      "업데이트 후 새로운 세션에서 /model, /effort 및 /fast 선택을 잊어버리는 에이전트 뷰 문제를 수정했습니다.",
+      "claude --teleport가 세션 링크를 수용하지 않는 문제와 /teleport가 불필요하게 다시 로그인하라고 요청하는 문제를 수정했습니다.",
+      "/code-review가 클라우드 세션에서 저장소의 REVIEW.md를 따르지 않는 문제를 수정했습니다.",
+      "원격 제어: 거부된 요청 후 연결이 종료되고, 모든 작업 중지 버튼을 누른 후 Claude가 스스로 다시 시작하는 문제를 수정했습니다.",
+      "원격 제어: 재연결 후 세션 제목이 변경되고 새로운 이름이 VS Code 또는 Claude 앱에 도달하지 않는 문제를 수정했습니다.",
+      "원격 제어: 전화기와 웹이 대화가 다른 모델로 전환될 때 경고하지 않는 문제를 수정했습니다.",
+      "Windows: Claude가 실행하는 명령이 앱을 종료한 후에도 계속 실행되는 문제와 되감기 후 백그라운드 명령이 계속되는 문제를 수정했습니다.",
+      "Windows: VS Code에서 신뢰한 폴더가 터미널에서 다시 질문받는 문제와 그 반대 문제를 수정했습니다.",
+      "압축 속도 개선: /compact, auto-compact 및 /rewind가 이제 초안 없이 직접 요약을 작성합니다.",
+      "claude -p가 다른 계정이나 API 키의 세션을 계속하기 전에 중지하도록 변경했습니다 (배포 중). --allow-account-switch 또는 CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1을 사용하면 계속 진행할 수 있습니다.",
+      "MCP 로그인 시 로컬 포트를 선택하는 방식을 변경했습니다: 제공자가 단일 포트만 수용하는 경우 --callback-port로 설정하세요.",
+      "게이트웨이: Claude Desktop이 제거한 데스크탑 설정일 때 경고와 함께 시작하도록 게이트웨이를 변경했습니다.",
+      "Windows: Bash가 PreToolUse 훅이 이중화한 대부분의 명령을 거부하도록 변경했습니다. 이러한 훅을 제거하세요: 2.1.340 이후로 필요하지 않으며, rm이 잘못된 파일을 삭제할 수 있습니다.",
+      "자체 호스팅 러너: --health-host 127.0.0.1, 오케스트레이터의 /readyz 페이지 및 거부된 모델 요청과 세션 해제에 대한 메트릭을 추가했습니다.",
+      "자체 호스팅 러너: 매우 긴 도구 목록을 가진 세션 시작 방식을 변경했습니다: 래퍼 스크립트가 --session-args-file, --sdk-url 및 CLAUDE_CONFIG_DIR를 전달하고 이 버전 이상을 시작해야 합니다.",
+      "[웹의 Claude Code] /goal로 목표를 설정한 후 작업 지시자와 중지 버튼이 사라지는 문제를 수정했습니다."
+    ]
+  },
+  {
     "version": "2.1.340",
     "date": "2026-12-08",
     "commands": [
