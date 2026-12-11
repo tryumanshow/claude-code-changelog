@@ -1,9 +1,10 @@
 # Claude Code Changelog Dashboard
 
-> Checked daily at 06:00 KST | Last updated: 2026-12-10 09:20 UTC
+> Checked daily at 06:00 KST | Last updated: 2026-12-11 10:50 UTC
 
 | 버전 | 날짜 | 추가된 커맨드/약어 | 주요 기능 |
 |------|------|-------------------|----------|
+| **v2.1.345** | 2026-12-10 | — | Added a way to resume workflows that failed or that you stopped: press p in /workflows. Agents that had finished don't run again / Added Shift-click to select text in fullscreen mode without draggi... |
 | **v2.1.341** | 2026-12-09 | — | Added customHeadersHelper, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token / Fixed claude -p printing a blank line, instead of the error... |
 | **v2.1.340** | 2026-12-08 | — | Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization / Added Google sign-in in /login for organizations that use Vertex AI and are managed in Anth... |
 | **v2.1.339** | 2026-12-07 | — | Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry / Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to ... |
@@ -83,7 +84,6 @@
 | **v2.1.251** | 2026-08-28 | — | Added PreModelSwitch and PostModelSwitch hook events (block, confirm, or annotate a model switch); SessionStart resume hooks now receive session staleness and the estimated re-cache cost / Added li... |
 | **v2.1.250** | 2026-08-28 | — | Bug fixes and reliability improvements |
 | **v2.1.248** | 2026-08-27 | `--restricted`, `--client-label` | Added --restricted (or CLAUDE_CODE_RESTRICTED=1): removes the built-in tools that run commands or code and WebFetch (unless named in --tools), keeps file tools inside the working directory, refuses... |
-| **v2.1.247** | 2026-08-26 | — | Added the SendFeedback tool: when something goes wrong in a session, Claude can draft a feedback report for you to review and send from /feedback (turn off with the feedbackDrafts setting) / Added ... |
 
 ---
 
