@@ -1,5 +1,129 @@
 [
   {
+    "version": "2.1.346",
+    "date": "2026-12-11",
+    "commands": [
+      {
+        "name": "/plugin",
+        "context": "improved",
+        "summary": "Added a warning to `claude plugin uninstall` and `/plugin` when a plugin's saved"
+      },
+      {
+        "name": "/compact",
+        "context": "fixed",
+        "summary": "Fixed Claude often ignoring your next message after you press Esc on `/compact` "
+      },
+      {
+        "name": "/rewind",
+        "context": "fixed",
+        "summary": "Fixed Claude often ignoring your next message after you press Esc on `/compact` "
+      },
+      {
+        "name": "/loop",
+        "context": "fixed",
+        "summary": "Fixed cloud and self-hosted sessions sometimes running an old message again afte"
+      },
+      {
+        "name": "/login",
+        "context": "fixed",
+        "summary": "Fixed picking a built-in command such as `/login` in the `/` menu running a skil"
+      },
+      {
+        "name": "/plan",
+        "context": "fixed",
+        "summary": "Fixed built-in commands such as `/plan` and `/goal` running twice when a new mes"
+      },
+      {
+        "name": "/goal",
+        "context": "fixed",
+        "summary": "Fixed built-in commands such as `/plan` and `/goal` running twice when a new mes"
+      },
+      {
+        "name": "/cd",
+        "context": "fixed",
+        "summary": "Fixed Claude not getting a folder's `AGENTS.md` after you `/cd` into it, and `In"
+      },
+      {
+        "name": "/code-review",
+        "context": "fixed",
+        "summary": "Fixed `/code-review` of a branch in a shallow clone reporting changes that the b"
+      },
+      {
+        "name": "/desktop",
+        "context": "fixed",
+        "summary": "Fixed `/desktop` failing when you run it before your first message"
+      },
+      {
+        "name": "/btw",
+        "context": "fixed",
+        "summary": "Fixed forking a `/btw` side question with `f` asking the question a second time"
+      },
+      {
+        "name": "--plugin-dir",
+        "context": "fixed",
+        "summary": "Fixed `cp` and `sed` asking for permission to edit files in skill, agent, comman"
+      },
+      {
+        "name": "--strict",
+        "context": "improved",
+        "summary": "Changed `claude plugin validate` to report files in a plugin's `bin/` folder as "
+      },
+      {
+        "name": "/review",
+        "context": "fixed",
+        "summary": "[VSCode] Fixed typing `/review` or `/new` running a built-in command instead of "
+      }
+    ],
+    "features": [
+      "Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project",
+      "Added a warning to claude plugin uninstall and /plugin when a plugin's saved options or secrets may not have been deleted, with what to do next",
+      "Added OTEL_LOG_SYSTEM_PROMPTS, which puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions; off by default",
+      "Added error.type, request settings and tool names to OpenTelemetry spans. Failed turns now have the status error, so check dashboards and alerts that count it",
+      "Added cc_entrypoint, the name of the Claude Code app in use, to metadata.user_id in requests through an LLM gateway; CLAUDE_CODE_ATTRIBUTION_HEADER=0 leaves it out",
+      "Fixed Claude often ignoring your next message after you press Esc on /compact or a ! command, or /rewind to a command",
+      "Fixed \"Summarize from here\" in /rewind losing part of the conversation when you pick a message that comes before an earlier summary",
+      "Fixed cloud and self-hosted sessions sometimes running an old message again after you press Stop, and Stop not ending a /loop that sets its own pace",
+      "Fixed picking a built-in command such as /login in the / menu running a skill of the same name",
+      "Fixed built-in commands such as /plan and /goal running twice when a new message interrupts a UserPromptSubmit hook",
+      "Fixed Claude not getting a folder's AGENTS.md after you /cd into it, and InstructionsLoaded hooks not firing for a subfolder's AGENTS.md when Claude reads a file there",
+      "Fixed Claude Code telling you to run /login when the API refuses a request for another reason, such as a blocked IP address",
+      "Fixed /code-review of a branch in a shallow clone reporting changes that the branch never made",
+      "Fixed /desktop failing when you run it before your first message",
+      "Fixed forking a /btw side question with f asking the question a second time",
+      "Fixed cp and sed asking for permission to edit files in skill, agent, command and --plugin-dir folders when they only read them",
+      "macOS: Fixed \"Not logged in\" at startup and remote MCP servers asking you to sign in again when the keychain is slow, and the keychain locking again after you enter its password",
+      "macOS: Fixed sysctl failing in the sandbox for values that the sandbox allows, such as hw.ncpu; ones that it refuses are now left out of the output with no error",
+      "Linux: Fixed sandboxed commands silently losing what they write to a hidden ~/.ssh, ~/.aws or ~/.okta; most such writes now fail with an error",
+      "Remote Control: Fixed messages that you type in a terminal being lost when the Claude app opens the same conversation again",
+      "Changed claude plugin validate to report files in a plugin's bin/ folder as a note, not a warning, so --strict no longer fails on them",
+      "[VSCode] Fixed typing /review or /new running a built-in command instead of your own command of that name"
+    ],
+    "features_ko": [
+      "macOS용 sandbox.allowNewRepositories 추가: 이를 활성화하면 샌드박스된 명령이 프로젝트 내에서 git 리포지토리를 클론하거나 생성할 수 있습니다.",
+      "플러그인의 저장된 옵션이나 비밀이 삭제되지 않았을 수 있다는 경고를 claude 플러그인 제거 및 /plugin에 추가하였으며, 다음에 해야 할 일을 안내합니다.",
+      "OTEL_LOG_SYSTEM_PROMPTS 추가: 사용자 정의 및 추가된 시스템 프롬프트를 OpenTelemetry 추적 스팬의 터미널 및 SDK 세션에 표시하며, 기본값은 꺼져 있습니다.",
+      "OpenTelemetry 스팬에 error.type, 요청 설정 및 도구 이름 추가. 실패한 턴은 이제 상태가 error로 표시되므로, 이를 집계하는 대시보드 및 알림을 확인하세요.",
+      "LLM 게이트웨이를 통한 요청의 metadata.user_id에 사용 중인 Claude Code 앱의 이름인 cc_entrypoint 추가; CLAUDE_CODE_ATTRIBUTION_HEADER=0으로 설정하면 제외됩니다.",
+      "/compact 또는 ! 명령어에서 Esc를 누른 후 Claude가 종종 다음 메시지를 무시하는 문제 수정.",
+      "/rewind에서 \"여기서 요약하기\"를 선택할 때 이전 요약보다 앞에 있는 메시지를 선택하면 대화의 일부가 손실되는 문제 수정.",
+      "클라우드 및 자체 호스팅 세션이 Stop을 누른 후 이전 메시지를 다시 실행하는 경우와 Stop이 자체 속도를 설정하는 /loop를 종료하지 않는 문제 수정.",
+      "/ 메뉴에서 /login과 같은 내장 명령을 선택할 때 동일한 이름의 스킬이 실행되는 문제 수정.",
+      "새 메시지가 UserPromptSubmit 훅을 방해할 때 /plan 및 /goal과 같은 내장 명령이 두 번 실행되는 문제 수정.",
+      "Claude가 /cd로 폴더에 들어간 후 AGENTS.md를 가져오지 않는 문제와 Claude가 그곳에서 파일을 읽을 때 하위 폴더의 AGENTS.md에 대해 InstructionsLoaded 훅이 작동하지 않는 문제 수정.",
+      "API가 차단된 IP 주소와 같은 다른 이유로 요청을 거부할 때 Claude Code가 /login을 실행하라고 안내하는 문제 수정.",
+      "얕은 클론에서 브랜치의 /code-review가 브랜치가 전혀 변경하지 않은 내용을 보고하는 문제 수정.",
+      "/desktop이 첫 메시지 전에 실행될 때 실패하는 문제 수정.",
+      "f가 질문을 두 번째로 묻는 /btw 사이드 질문 포크 문제 수정.",
+      "cp 및 sed가 skill, agent, command 및 --plugin-dir 폴더의 파일을 읽기만 할 때 편집 권한을 요청하는 문제 수정.",
+      "macOS: 시작 시 \"로그인하지 않음\" 메시지와 원격 MCP 서버가 키체인이 느릴 때 다시 로그인하라고 요청하는 문제 수정, 키체인 비밀번호 입력 후 다시 잠기는 문제 수정.",
+      "macOS: 샌드박스가 허용하는 값인 hw.ncpu에 대해 sysctl이 실패하는 문제 수정; 거부되는 값은 오류 없이 출력에서 제외됩니다.",
+      "Linux: 샌드박스된 명령이 숨겨진 ~/.ssh, ~/.aws 또는 ~/.okta에 쓰는 내용을 조용히 잃어버리는 문제 수정; 대부분의 이러한 쓰기는 이제 오류와 함께 실패합니다.",
+      "원격 제어: Claude 앱이 동일한 대화를 다시 열 때 터미널에 입력한 메시지가 손실되는 문제 수정.",
+      "claude 플러그인 validate를 변경하여 플러그인의 bin/ 폴더에 있는 파일을 경고가 아닌 주의 사항으로 보고하므로 --strict가 더 이상 실패하지 않습니다.",
+      "[VSCode] /review 또는 /new를 입력할 때 내 명령이 아닌 내장 명령이 실행되는 문제 수정."
+    ]
+  },
+  {
     "version": "2.1.345",
     "date": "2026-12-10",
     "commands": [
