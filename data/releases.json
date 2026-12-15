@@ -1,5 +1,259 @@
 [
   {
+    "version": "2.1.347",
+    "date": "2026-12-14",
+    "commands": [
+      {
+        "name": "/eval-builder",
+        "context": "new",
+        "summary": "Added `/eval-builder` (beta on paid Claude plans) to test `/code-review` on your"
+      },
+      {
+        "name": "/code-review",
+        "context": "improved",
+        "summary": "Added `/eval-builder` (beta on paid Claude plans) to test `/code-review` on your"
+      },
+      {
+        "name": "Ctrl+X",
+        "context": "improved",
+        "summary": "Added a prompt to allow an action that auto mode blocked, shown when Claude stop"
+      },
+      {
+        "name": "/desktop",
+        "context": "improved",
+        "summary": "Added `/desktop` and `claude --desktop` for people signed in with an API key or "
+      },
+      {
+        "name": "--desktop",
+        "context": "improved",
+        "summary": "Added `/desktop` and `claude --desktop` for people signed in with an API key or "
+      },
+      {
+        "name": "/logout",
+        "context": "improved",
+        "summary": "Added a warning to `/logout` and `claude auth logout` that names the MCP server "
+      },
+      {
+        "name": "/compact",
+        "context": "fixed",
+        "summary": "Fixed Claude being told to carry on with its last task and ask you nothing after"
+      },
+      {
+        "name": "/login",
+        "context": "fixed",
+        "summary": "Fixed Claude Code telling you to run `/login` or sign in when a firewall, proxy "
+      },
+      {
+        "name": "/mcp",
+        "context": "fixed",
+        "summary": "Fixed Re-authenticate in `/mcp` signing you out of some servers; to revoke the o"
+      },
+      {
+        "name": "--channels",
+        "context": "fixed",
+        "summary": "Fixed messages from a channel (`--channels`) being lost in the terminal when it "
+      },
+      {
+        "name": "--continue",
+        "context": "fixed",
+        "summary": "Fixed `claude --continue` in a worktree opening an old copy of a Claude Desktop "
+      },
+      {
+        "name": "/resume",
+        "context": "fixed",
+        "summary": "Fixed `claude --continue` in a worktree opening an old copy of a Claude Desktop "
+      },
+      {
+        "name": "/rewind",
+        "context": "fixed",
+        "summary": "Fixed `/rewind` leaving agents running that the removed messages had started, an"
+      },
+      {
+        "name": "--rewind-files",
+        "context": "fixed",
+        "summary": "Fixed `/rewind` leaving agents running that the removed messages had started, an"
+      },
+      {
+        "name": "--plugin-dir",
+        "context": "fixed",
+        "summary": "Fixed sessions with `--plugin-dir`, `--mcp-config` or `--agents` still being ref"
+      },
+      {
+        "name": "--mcp-config",
+        "context": "fixed",
+        "summary": "Fixed sessions with `--plugin-dir`, `--mcp-config` or `--agents` still being ref"
+      },
+      {
+        "name": "--agents",
+        "context": "fixed",
+        "summary": "Fixed sessions with `--plugin-dir`, `--mcp-config` or `--agents` still being ref"
+      },
+      {
+        "name": "/clear",
+        "context": "improved",
+        "summary": "Changed recovery from unexplained 400 errors behind gateways and on Bedrock, Ver"
+      },
+      {
+        "name": "/effort",
+        "context": "improved",
+        "summary": "Improved `/effort` and `ultrathink` on Bedrock, Google Cloud and the Claude apps"
+      },
+      {
+        "name": "/ultrareview",
+        "context": "fixed",
+        "summary": "Fixed Esc while `/ultrareview` starts saying \"cancelled\" when the review still r"
+      },
+      {
+        "name": "/cost",
+        "context": "fixed",
+        "summary": "Fixed `/cost` and the status line reporting a prompt cache miss that didn't happ"
+      },
+      {
+        "name": "/background",
+        "context": "fixed",
+        "summary": "Fixed teammates in tmux and iTerm2 panes leaving their team when you press `←` t"
+      },
+      {
+        "name": "/tui",
+        "context": "fixed",
+        "summary": "Fixed teammates in tmux and iTerm2 panes leaving their team when you press `←` t"
+      },
+      {
+        "name": "/setup-bedrock",
+        "context": "fixed",
+        "summary": "Fixed teammates in tmux and iTerm2 panes leaving their team when you press `←` t"
+      },
+      {
+        "name": "/setup-vertex",
+        "context": "fixed",
+        "summary": "Fixed teammates in tmux and iTerm2 panes leaving their team when you press `←` t"
+      },
+      {
+        "name": "/memory",
+        "context": "fixed",
+        "summary": "Fixed narrow windows cutting off file names in `/memory` and the default model i"
+      },
+      {
+        "name": "/model",
+        "context": "fixed",
+        "summary": "Fixed narrow windows cutting off file names in `/memory` and the default model i"
+      },
+      {
+        "name": "/design-sync",
+        "context": "fixed",
+        "summary": "Fixed `/design-sync` leaving out some fonts, components and docs, and cropping s"
+      },
+      {
+        "name": "/remote-control",
+        "context": "improved",
+        "summary": "Changed `/remote-control <message>` to turn Remote Control on and send the messa"
+      },
+      {
+        "name": "/rename",
+        "context": "improved",
+        "summary": "Changed `/remote-control <message>` to turn Remote Control on and send the messa"
+      },
+      {
+        "name": "--only-plugins",
+        "context": "improved",
+        "summary": "Changed `claude remote-control --only-plugins claude-science`: root can use it w"
+      },
+      {
+        "name": "--dangerously-skip-sandbox",
+        "context": "improved",
+        "summary": "Changed `claude remote-control --only-plugins claude-science`: root can use it w"
+      },
+      {
+        "name": "--environment-secret-file",
+        "context": "new",
+        "summary": "Self-hosted runner: Added secret rotation without a restart: the orchestrator pi"
+      },
+      {
+        "name": "--nested-model-access",
+        "context": "improved",
+        "summary": "Self-hosted runner: Changed (breaking) sessions with `--nested-model-access` and"
+      }
+    ],
+    "features": [
+      "Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps",
+      "Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press ctrl+x y to always allow it or ctrl+x o to allow it once",
+      "Added a prompt in VS Code and background sessions before a conversation continues on a different account or organization than it started on (rolling out)",
+      "Added a check on macOS, Linux and WSL that refuses to rm your home folder, the whole disk or a top-level system folder, even in a script; not on self-hosted runners or with a temporary config folder",
+      "Added /desktop and claude --desktop for people signed in with an API key or a Console account; /desktop asks before it copies your session to Claude Desktop",
+      "Added company sign-in through device management: set inferenceIdpOidc and ANTHROPIC_BASE_URL in managed settings, and people sign in through your identity provider with no apiKeyHelper script",
+      "Added skills from MCP servers (beta) on Bedrock, Vertex, Foundry and other clouds, though not in claude -p, if an admin sets disableDirectMcpSkills to false in managed settings",
+      "Added MCP tasks (long-running tool calls) in forks, in subagents in VS Code and Claude Desktop, and in both apps on Bedrock, Vertex and Foundry; CLAUDE_CODE_DISABLE_MCP_TASKS=1 turns them off",
+      "Added a warning in the last 7 days before an Enterprise Admin Console sign-in expires: at startup, on stderr in claude -p, and as a date in claude auth status",
+      "Added retries to OpenTelemetry exports over HTTP when the collector can't be reached, and support for IPv6 addresses and user:password@ in endpoints",
+      "Added search to Claude's Artifact tool, so that it can find your artifacts by title",
+      "Added a warning to /logout and claude auth logout that names the MCP server logins that could not be revoked",
+      "Fixed Claude being told to carry on with its last task and ask you nothing after /compact, or when a compaction runs just before your new prompt",
+      "Fixed Claude Code telling you to run /login or sign in when a firewall, proxy or organization policy refuses a request (403)",
+      "Fixed Re-authenticate in /mcp signing you out of some servers; to revoke the old token, choose Clear authentication first (anthropics/claude-code#113862)",
+      "Fixed messages from a channel (--channels) being lost in the terminal when it sent them before Claude Code had listed its tools",
+      "Fixed claude --continue in a worktree opening an old copy of a Claude Desktop conversation, and /resume listing a stopped background conversation twice or giving Claude an old CLAUDE.md",
+      "Fixed /rewind leaving agents running that the removed messages had started, and not saying when a file has no usable backup; --rewind-files now exits with status 1 if that left nothing restored",
+      "Fixed sessions with --plugin-dir, --mcp-config or --agents still being refused after an admin removed disableSideloadFlags from server-managed settings",
+      "Fixed SessionStart hook messages not showing after /clear, plain text from mcp_tool hooks on a prompt not reaching Claude, and plugin InstructionsLoaded hooks not running as claude -p starts",
+      "Fixed every turn failing after /effort or a compaction behind a gateway that drops or rewrites effort settings, and turns failing behind LiteLLM when it falls back to an older model",
+      "Fixed Esc while /ultrareview starts saying \"cancelled\" when the review still ran and could bill you; it now stops it, or says that it couldn't",
+      "Fixed /cost and the status line reporting a prompt cache miss that didn't happen after Claude asked the advisor (anthropics/claude-code#114031)",
+      "Fixed teammates in tmux and iTerm2 panes leaving their team when you press ← there or run /background, /tui, /setup-bedrock or /setup-vertex",
+      "Fixed narrow windows cutting off file names in /memory and the default model in /model, and hiding \"don't ask again\" for Web Search",
+      "Fixed /design-sync leaving out some fonts, components and docs, and cropping some toasts and dialogs",
+      "Improved /effort and ultrathink on Bedrock, Google Cloud and the Claude apps gateway: with newer models, changing effort keeps the prompt cache, and ultrathink runs its turn at xhigh",
+      "Changed /remote-control <message> to turn Remote Control on and send the message to Claude; to name the session, use /rename. /remote-control off now turns it off",
+      "Changed claude remote-control --only-plugins claude-science: root can use it with --dangerously-skip-sandbox, it asks about GPUs where there's a job scheduler, and most updates don't make it ask",
+      "Changed /logout and claude auth logout to ask MCP servers to revoke recently used logins where possible; some servers also sign you out on your other computers",
+      "Changed /code-review with no target to review only the current branch of a Graphite or git-town stack. For all of it: /code-review origin/main...HEAD plus uncommitted changes",
+      "Changed /code-review's findings: ones about security or your REVIEW.md are labeled, and \"Important\" is gone, because any finding with no label is important",
+      "Changed recovery from unexplained 400 errors behind gateways and on Bedrock, Vertex and Foundry: Claude Code retries once, then turns off optional API features until /clear",
+      "Self-hosted runner: Added secret rotation without a restart: the orchestrator picks up a new secret from --environment-secret-file",
+      "Self-hosted runner: Changed (breaking) sessions with --nested-model-access and server-managed settings: an older Claude Code started inside one is refused. Update it, or turn the option off",
+      "[VSCode] Fixed /model saying that it switched back to the session's first model while prompts kept going to another",
+      "[VSCode] Fixed Claude being unable to use the Chrome tab that @browser opens or that you pick from its list; /clear closes that tab unless you picked a page"
+    ],
+    "features_ko": [
+      "/eval-builder (유료 Claude 플랜의 베타) 추가: 과거의 pull request에서 /code-review를 테스트하고 REVIEW.md 변경이 도움이 되는지 확인합니다.",
+      "Claude가 중단될 때 자동 모드가 차단한 작업을 허용하는 프롬프트 추가. 터미널에서 ctrl+x y를 눌러 항상 허용하거나 ctrl+x o를 눌러 한 번만 허용합니다.",
+      "대화가 시작된 계정이나 조직과 다른 계정이나 조직에서 계속될 때 VS Code와 백그라운드 세션에 프롬프트 추가 (배포 중)",
+      "macOS, Linux 및 WSL에서 홈 폴더, 전체 디스크 또는 최상위 시스템 폴더를 rm하는 것을 거부하는 체크 추가; 자가 호스팅된 러너나 임시 구성 폴더에서는 적용되지 않음",
+      "API 키 또는 Console 계정으로 로그인한 사람들을 위한 /desktop 및 claude --desktop 추가; /desktop은 세션을 Claude Desktop으로 복사하기 전에 확인합니다.",
+      "장치 관리를 통한 회사 로그인 추가: 관리 설정에서 inferenceIdpOidc 및 ANTHROPIC_BASE_URL 설정, apiKeyHelper 스크립트 없이 신원 공급자를 통해 로그인합니다.",
+      "MCP 서버에서의 기술 추가 (베타): Bedrock, Vertex, Foundry 및 기타 클라우드에서 사용 가능, 단 claude -p에서는 사용 불가, 관리 설정에서 disableDirectMcpSkills를 false로 설정한 경우에 한함",
+      "포크, VS Code 및 Claude Desktop의 서브 에이전트, Bedrock, Vertex 및 Foundry의 두 앱에서 MCP 작업(장기 실행 도구 호출) 추가; CLAUDE_CODE_DISABLE_MCP_TASKS=1로 비활성화 가능",
+      "Enterprise Admin Console 로그인 만료 7일 전 경고 추가: 시작 시, claude -p의 stderr에서, claude auth 상태에서 날짜로 표시",
+      "수집기가 도달할 수 없을 때 OpenTelemetry HTTP 내보내기에 재시도 추가, 엔드포인트에서 IPv6 주소 및 user:password@ 지원 추가",
+      "Claude의 Artifact 도구에 검색 기능 추가, 제목으로 아티팩트를 찾을 수 있습니다.",
+      "/logout 및 claude auth logout에 MCP 서버 로그인을 취소할 수 없는 경고 추가",
+      "/compact 후 Claude가 마지막 작업을 계속하라고 지시하고 아무것도 묻지 않도록 수정; 또는 새로운 프롬프트 직전에 압축이 실행될 때",
+      "방화벽, 프록시 또는 조직 정책이 요청을 거부할 때 Claude Code가 /login 또는 로그인하라고 지시하는 문제 수정 (403)",
+      "/mcp에서 재인증이 일부 서버에서 로그아웃되도록 수정; 이전 토큰을 취소하려면 먼저 Clear authentication을 선택하세요 (anthropics/claude-code#113862)",
+      "채널(--channels)에서 보낸 메시지가 Claude Code가 도구를 나열하기 전에 터미널에서 사라지는 문제 수정",
+      "claude --continue가 작업 트리에서 이전 Claude Desktop 대화의 복사본을 열고, /resume이 중단된 백그라운드 대화를 두 번 나열하거나 이전 CLAUDE.md를 제공하는 문제 수정",
+      "/rewind가 제거된 메시지로 시작된 에이전트를 계속 실행하게 하고, 파일에 사용 가능한 백업이 없을 때 알리지 않는 문제 수정; --rewind-files는 복원된 것이 없으면 상태 1로 종료합니다.",
+      "--plugin-dir, --mcp-config 또는 --agents가 있는 세션이 관리자가 disableSideloadFlags를 서버 관리 설정에서 제거한 후에도 거부되는 문제 수정",
+      "/clear 후 SessionStart 훅 메시지가 표시되지 않거나, 프롬프트에서 mcp_tool 훅의 일반 텍스트가 Claude에 도달하지 않거나, claude -p 시작 시 플러그인 InstructionsLoaded 훅이 실행되지 않는 문제 수정",
+      "/effort 또는 게이트웨이 뒤의 압축 후 모든 턴이 실패하는 문제 수정, LiteLLM 뒤에서 이전 모델로 돌아갈 때 턴이 실패하는 문제 수정",
+      "/ultrareview 시작 시 Esc를 눌러 \"취소됨\"이라고 표시되던 문제 수정; 이제는 이를 중지하거나 중지할 수 없다고 알립니다.",
+      "/cost 및 상태 라인이 Claude가 조언자에게 요청한 후 발생하지 않은 프롬프트 캐시 미스를 보고하는 문제 수정 (anthropics/claude-code#114031)",
+      "tmux 및 iTerm2 창에서 ←를 누르거나 /background, /tui, /setup-bedrock 또는 /setup-vertex를 실행할 때 팀을 떠나는 동료 문제 수정",
+      "/memory의 파일 이름과 /model의 기본 모델이 좁은 창에서 잘리는 문제 수정, Web Search에 대한 \"다시 묻지 않기\" 숨김 문제 수정",
+      "/design-sync에서 일부 글꼴, 구성 요소 및 문서가 누락되고 일부 토스트 및 대화 상자가 잘리는 문제 수정",
+      "Bedrock, Google Cloud 및 Claude 앱 게이트웨이에서 /effort 및 ultrathink 개선: 최신 모델로 전환 시 프롬프트 캐시를 유지하고 ultrathink가 xhigh에서 턴을 실행합니다.",
+      "/remote-control <message>를 변경하여 원격 제어를 켜고 메시지를 Claude로 전송합니다; 세션 이름을 지정하려면 /rename을 사용하세요. /remote-control off는 이제 이를 끕니다.",
+      "claude remote-control --only-plugins claude-science를 변경하여 root가 --dangerously-skip-sandbox로 사용할 수 있으며, 작업 스케줄러가 있는 경우 GPU에 대해 묻고, 대부분의 업데이트가 묻지 않도록 합니다.",
+      "/logout 및 claude auth logout을 변경하여 가능한 경우 최근 사용된 로그인을 취소하도록 MCP 서버에 요청합니다; 일부 서버는 다른 컴퓨터에서도 로그아웃합니다.",
+      "/code-review에서 대상 없이 변경하여 Graphite 또는 git-town 스택의 현재 브랜치만 검토합니다. 모든 경우에 대해: /code-review origin/main...HEAD 및 커밋되지 않은 변경 사항",
+      "/code-review의 결과 변경: 보안 또는 REVIEW.md에 대한 항목에 레이블이 붙고, \"중요\"는 사라졌습니다. 레이블이 없는 모든 결과는 중요합니다.",
+      "게이트웨이 뒤의 설명되지 않은 400 오류 및 Bedrock, Vertex, Foundry에서의 복구 변경: Claude Code는 한 번 재시도한 후 /clear까지 선택적 API 기능을 끕니다.",
+      "자체 호스팅된 러너: 재시작 없이 비밀 회전 추가: 오케스트레이터가 --environment-secret-file에서 새로운 비밀을 가져옵니다.",
+      "자체 호스팅된 러너: --nested-model-access 및 서버 관리 설정으로 세션 변경(파괴적): 이전 Claude Code가 내부에서 시작된 경우 거부됩니다. 업데이트하거나 옵션을 끄세요.",
+      "[VSCode] /model이 세션의 첫 번째 모델로 다시 전환되었다고 말하는 문제 수정, 프롬프트는 계속 다른 모델로 가고 있습니다.",
+      "[VSCode] Claude가 @browser가 열거나 목록에서 선택한 Chrome 탭을 사용할 수 없는 문제 수정; /clear는 페이지를 선택하지 않는 한 해당 탭을 닫습니다."
+    ]
+  },
+  {
     "version": "2.1.346",
     "date": "2026-12-11",
     "commands": [
