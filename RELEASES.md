@@ -1,9 +1,10 @@
 # Claude Code Changelog Dashboard
 
-> Checked daily at 06:00 KST | Last updated: 2026-12-15 15:20 UTC
+> Checked daily at 06:00 KST | Last updated: 2026-12-16 09:28 UTC
 
 | 버전 | 날짜 | 추가된 커맨드/약어 | 주요 기능 |
 |------|------|-------------------|----------|
+| **v2.1.348** | 2026-12-15 | — | Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image / Added keys to select text and open links in fullscreen mod... |
 | **v2.1.347** | 2026-12-14 | `/eval-builder`, `--environment-secret-file` | Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps / Added a prompt to allow an action that auto mode blocked, shown... |
 | **v2.1.346** | 2026-12-11 | — | Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project / Added a warning to claude plugin uninstall and /plugin when a... |
 | **v2.1.345** | 2026-12-10 | — | Added a way to resume workflows that failed or that you stopped: press p in /workflows. Agents that had finished don't run again / Added Shift-click to select text in fullscreen mode without draggi... |
@@ -83,7 +84,6 @@
 | **v2.1.258** | 2026-09-01 | — | Fixed Claude Code failing to launch on macOS 12 (Monterey), a regression introduced in 2.1.255 / Fixed remote and scheduled sessions failing with "user messages must have non-empty content" after a... |
 | **v2.1.257** | 2026-09-01 | — | Added Claude Fable 5.1 (claude-fable-5-1), now the default Fable model — 1M context, $10/$50 per Mtok with $0.25/Mtok cache reads / Added "Time format" (timeFormat) and timeZone settings: 12-hour, ... |
 | **v2.1.252** | 2026-08-31 | — | Fixed Bash commands failing with "task output swap refused (tasks dir moved or linked)" on some Macs / Fixed "always allow" not saving in a project that has no .claude/settings.local.json yet / Fix... |
-| **v2.1.251** | 2026-08-28 | — | Added PreModelSwitch and PostModelSwitch hook events (block, confirm, or annotate a model switch); SessionStart resume hooks now receive session staleness and the estimated re-cache cost / Added li... |
 
 ---
 
