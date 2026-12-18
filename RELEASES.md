@@ -1,9 +1,10 @@
 # Claude Code Changelog Dashboard
 
-> Checked daily at 06:00 KST | Last updated: 2026-12-17 01:44 UTC
+> Checked daily at 06:00 KST | Last updated: 2026-12-18 00:21 UTC
 
 | 버전 | 날짜 | 추가된 커맨드/약어 | 주요 기능 |
 |------|------|-------------------|----------|
+| **v2.1.352** | 2026-12-17 | — | Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment, each finding goes to its own branch's pull request / Added supp... |
 | **v2.1.351** | 2026-12-16 | — | Bug fixes and reliability improvements |
 | **v2.1.350** | 2026-12-16 | — | Bug fixes and reliability improvements |
 | **v2.1.349** | 2026-12-16 | — | Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues / A... |
@@ -83,7 +84,6 @@
 | **v2.1.263** | 2026-09-06 | — | Bug fixes and reliability improvements |
 | **v2.1.261** | 2026-09-04 | `--append-subagent-system-prompt-file`, `/skill-doctor` | Added an "Organization policy" line to /status and claude doctor that says why your organization's policy could not be loaded, such as a proxy not passing the endpoint through / Added bashOutputMax... |
 | **v2.1.260** | 2026-09-03 | — | Added a diff panel that opens beside the conversation in fullscreen mode and shows your uncommitted changes as Claude edits; toggle it with /diff / Added a likely cause for prompt-cache misses (e.g... |
-| **v2.1.259** | 2026-09-02 | `--permission-prompts` | Added managedMcpServers managed setting: organizations can provide HTTP/SSE MCP servers to every user (same entry shape as .mcp.json); entries that name a command to run are skipped / Added --permi... |
 
 ---
 
