@@ -1,5 +1,240 @@
 [
   {
+    "version": "2.1.353",
+    "date": "2026-12-18",
+    "commands": [
+      {
+        "name": "--output-format",
+        "context": "improved",
+        "summary": "Added `earlier_results` to `claude -p --output-format json`: the answers of earl"
+      },
+      {
+        "name": "Ctrl+X",
+        "context": "improved",
+        "summary": "Added `ctrl+x d` to deny a blocked site or command and go on to the next prompt"
+      },
+      {
+        "name": "/model",
+        "context": "improved",
+        "summary": "Added retirement warnings for Claude Opus 4.1, which retires on Bedrock on Janua"
+      },
+      {
+        "name": "--teleport",
+        "context": "fixed",
+        "summary": "Fixed `--teleport` refusing to switch to a cloud session's branch after a push f"
+      },
+      {
+        "name": "/rewind",
+        "context": "fixed",
+        "summary": "Fixed `/rewind` overwriting or deleting files that only the previous conversatio"
+      },
+      {
+        "name": "/resume",
+        "context": "fixed",
+        "summary": "Fixed `/rewind` overwriting or deleting files that only the previous conversatio"
+      },
+      {
+        "name": "/goal",
+        "context": "fixed",
+        "summary": "Fixed a queued message, a background task's report or an active `/goal` restarti"
+      },
+      {
+        "name": "Ctrl+K",
+        "context": "fixed",
+        "summary": "Fixed Claude missing finished background commands and agent results when you sto"
+      },
+      {
+        "name": "--json-schema",
+        "context": "fixed",
+        "summary": "Fixed `structured_output` missing from `claude -p --output-format json --json-sc"
+      },
+      {
+        "name": "--tools",
+        "context": "fixed",
+        "summary": "Fixed Claude writing made-up tool calls and test results when all tools are turn"
+      },
+      {
+        "name": "/plugin",
+        "context": "improved",
+        "summary": "[VSCode] Added `/plugin install <plugin>@<marketplace>` and `/plugin install <pl"
+      },
+      {
+        "name": "--config",
+        "context": "fixed",
+        "summary": "Fixed `claude plugin install --config` saying only \"already installed\" after it "
+      },
+      {
+        "name": "--strict",
+        "context": "fixed",
+        "summary": "Fixed `claude plugin validate --strict` passing a `commands`, `outputStyles` or "
+      },
+      {
+        "name": "Ctrl+C",
+        "context": "fixed",
+        "summary": "Fixed sometimes being signed out after pressing Ctrl+C at startup, or holding it"
+      },
+      {
+        "name": "/login",
+        "context": "fixed",
+        "summary": "Fixed Claude Code staying on the Team plan until the next `/login` after an orga"
+      },
+      {
+        "name": "/clear",
+        "context": "fixed",
+        "summary": "Fixed `@` finding no files after running `/clear` while a large repository was b"
+      },
+      {
+        "name": "/run-skill-generator",
+        "context": "fixed",
+        "summary": "Fixed `/run-skill-generator` missing an app's existing run skill when started fr"
+      },
+      {
+        "name": "/diff",
+        "context": "fixed",
+        "summary": "Fixed `/diff` counting an extra blank line for each file Claude created (anthrop"
+      },
+      {
+        "name": "/stats",
+        "context": "fixed",
+        "summary": "Fixed `/stats` bullets not matching the chart's colors (anthropics/claude-code#8"
+      },
+      {
+        "name": "/usage",
+        "context": "fixed",
+        "summary": "Remote Control: Fixed `/usage`, `/goal`, `/rename` and other commands sent to a "
+      },
+      {
+        "name": "/rename",
+        "context": "fixed",
+        "summary": "Remote Control: Fixed `/usage`, `/goal`, `/rename` and other commands sent to a "
+      },
+      {
+        "name": "--resume",
+        "context": "improved",
+        "summary": "Improved `claude --resume` in sessions that you used in the desktop app: the app"
+      },
+      {
+        "name": "/claude-api",
+        "context": "improved",
+        "summary": "Improved the `/claude-api` skill: guides for Managed Agents in C# and for batche"
+      },
+      {
+        "name": "/mcp",
+        "context": "improved",
+        "summary": "Changed MCP sign-ins from a link that Claude gives you: after you finish in your"
+      },
+      {
+        "name": "/permissions",
+        "context": "improved",
+        "summary": "Changed a sandbox site's \"always allow\" to end as soon as you delete its rule in"
+      },
+      {
+        "name": "/background",
+        "context": "improved",
+        "summary": "Changed `/background` to ask first when a running sandboxed command would lose i"
+      },
+      {
+        "name": "/config",
+        "context": "improved",
+        "summary": "Changed most animations to hold still when your Mac's Reduce Motion setting is o"
+      },
+      {
+        "name": "--all",
+        "context": "improved",
+        "summary": "Changed `claude plugin disable --all` to leave built-in plugins that are on by d"
+      },
+      {
+        "name": "--hide-token-from-sandbox",
+        "context": "new",
+        "summary": "Self-hosted runner: Added `--hide-token-from-sandbox` (not on Windows), which gi"
+      }
+    ],
+    "features": [
+      "Skills from MCP servers are now generally available",
+      "Added earlier_results to claude -p --output-format json: the answers of earlier turns, when background work starts another turn",
+      "Added ctrl+x d to deny a blocked site or command and go on to the next prompt",
+      "Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, or set CLAUDE_CODE_IMAGE_THUMBNAILS=0 to turn them off",
+      "Added tooltips that show a link's address on hover in fullscreen, except on third-party providers",
+      "Added a hand pointer over buttons and links in fullscreen in Ghostty, kitty and foot, except on third-party providers",
+      "Added retirement warnings for Claude Opus 4.1, which retires on Bedrock on January 8, 2027 and was retired on Vertex on September 14, 2026; use /model to switch",
+      "Added a Claude in Chrome section to claude doctor that shows when your organization's policy disables it and names the policy key",
+      "Added claude doctor warnings on macOS and Linux for Windows-style sandbox paths in your own settings, and for a managed sandbox.enabled: false that turns off your own sandbox setting",
+      "Mods: Added an { asApp: true } option to $.mcp.call, to call MCP tools marked app-only (_meta.ui.visibility: [\"app\"]), which stay hidden from the model",
+      "Fixed --teleport refusing to switch to a cloud session's branch after a push from elsewhere, such as GitHub's Update branch: it now takes the session's own last commit (regression in 2.1.348)",
+      "Fixed /rewind overwriting or deleting files that only the previous conversation edited, after /resume into a conversation with no checkpoints",
+      "Fixed /rewind restoring the wrong text on macOS and Windows after resuming a compacted session without a restart, and, in resumed sessions, skipping files changed by a prompt you had taken back",
+      "Fixed a queued message, a background task's report or an active /goal restarting work you had stopped, on Bedrock, Vertex and Foundry, or with telemetry off",
+      "Fixed Claude missing finished background commands and agent results when you stop background agents with Ctrl+X Ctrl+K",
+      "Fixed structured_output missing from claude -p --output-format json --json-schema when background work or another session's message started a later turn",
+      "Fixed Claude writing made-up tool calls and test results when all tools are turned off with --tools \"\"",
+      "Fixed holding Enter after /plugin, /plugin enable, /plugin disable or Uninstall accidentally installing plugins or turning the wrong one on or off",
+      "Fixed claude plugin install --config saying only \"already installed\" after it saved new option values (anthropics/claude-code#102304)",
+      "Fixed claude plugin validate --strict passing a commands, outputStyles or workflows file in plugin.json that never loads because of its extension (anthropics/claude-code#114158)",
+      "Fixed sometimes being signed out after pressing Ctrl+C at startup, or holding it to quit on macOS, while Claude Code was renewing your login",
+      "Fixed Claude Code staying on the Team plan until the next /login after an organization moved to Enterprise",
+      "Fixed @ finding no files after running /clear while a large repository was being indexed, or when a folder in the project's .claude gives an I/O error",
+      "Fixed claude install reporting success when interrupted with Ctrl+C (it now exits with code 130), and claude doctor reporting search as OK when the bundled ripgrep fails",
+      "Fixed /run-skill-generator missing an app's existing run skill when started from the root of a monorepo (anthropics/claude-code#81842)",
+      "Fixed /diff counting an extra blank line for each file Claude created (anthropics/claude-code#93710), and cutting long repository names in its tabs so that they looked the same",
+      "Fixed /stats bullets not matching the chart's colors (anthropics/claude-code#85473), and inline code in replies ignoring a custom theme's permission color (anthropics/claude-code#73837)",
+      "Agent teams: Fixed TaskUpdate not warning when an agent claims a task that is still blocked (anthropics/claude-code#101029)",
+      "Remote Control: Fixed /usage, /goal, /rename and other commands sent to a terminal session while Claude is working showing their answer only after the turn ended",
+      "Improved claude --resume in sessions that you used in the desktop app: the app's notes to Claude are now one line, not shown as your own message",
+      "Improved the /claude-api skill: guides for Managed Agents in C# and for batches and files in Ruby and Rust, and code that fits the current Anthropic SDKs and uses their built-in helpers",
+      "Changed MCP sign-ins from a link that Claude gives you: after you finish in your browser, Claude Code asks you to confirm, with No selected; sessions that can't ask are sent to /mcp",
+      "Changed a sandbox site's \"always allow\" to end as soon as you delete its rule in /permissions, with no restart, in foreground sessions",
+      "Changed /background to ask first when a running sandboxed command would lose its network access",
+      "Changed most animations to hold still when your Mac's Reduce Motion setting is on. To bring them back, turn off \"Reduce motion\" in /config",
+      "Changed dialogs such as /model to dim the transcript in fullscreen, except on third-party providers; set CLAUDE_CODE_DIM_BEHIND_DIALOGS=0 to turn this off",
+      "Changed desktop notifications on most claude.ai accounts to show the session's name and the start of Claude's reply; to hide them, turn off \"Show previews in local notifications\" in /config",
+      "Changed claude plugin disable --all to leave built-in plugins that are on by default alone; if an earlier run turned one off, run claude plugin enable cc-plugin-<name>@builtin",
+      "Self-hosted runner: Added --hide-token-from-sandbox (not on Windows), which gives commands in the Bash sandbox a stand-in for the session token",
+      "[VSCode] Added /plugin install <plugin>@<marketplace> and /plugin install <plugin> --marketplace <source>, which open that plugin's install step"
+    ],
+    "features_ko": [
+      "MCP 서버의 기술이 이제 일반적으로 사용 가능합니다.",
+      "claude -p --output-format json에 earlier_results를 추가했습니다: 백그라운드 작업이 다른 턴을 시작할 때 이전 턴의 답변입니다.",
+      "차단된 사이트나 명령을 거부하고 다음 프롬프트로 넘어가기 위해 ctrl+x d를 추가했습니다.",
+      "Ghostty와 kitty의 전체 화면 전사에 이미지 썸네일을 추가했습니다. 서드파티 제공자는 제외됩니다; 클릭하여 확대하거나 CLAUDE_CODE_IMAGE_THUMBNAILS=0으로 설정하여 끌 수 있습니다.",
+      "전체 화면에서 마우스를 올리면 링크의 주소를 보여주는 툴팁을 추가했습니다. 서드파티 제공자는 제외됩니다.",
+      "Ghostty, kitty 및 foot의 전체 화면에서 버튼과 링크 위에 손가락 포인터를 추가했습니다. 서드파티 제공자는 제외됩니다.",
+      "Claude Opus 4.1에 대한 은퇴 경고를 추가했습니다. 이는 2027년 1월 8일 Bedrock에서 은퇴하며, 2026년 9월 14일 Vertex에서 은퇴했습니다; /model을 사용하여 전환하세요.",
+      "조직의 정책이 이를 비활성화할 때를 보여주는 Claude in Chrome 섹션을 claude doctor에 추가했습니다. 정책 키의 이름도 표시됩니다.",
+      "macOS 및 Linux에서 Windows 스타일 샌드박스 경로에 대한 claude doctor 경고를 추가했습니다. 관리된 sandbox.enabled: false가 자신의 샌드박스 설정을 끕니다.",
+      "Mods: MCP 도구를 호출하기 위해 $.mcp.call에 { asApp: true } 옵션을 추가했습니다. 이는 모델에서 숨겨진 앱 전용(_meta.ui.visibility: [\"app\"])으로 표시됩니다.",
+      "--teleport가 다른 곳에서 푸시된 후 클라우드 세션의 브랜치로 전환을 거부하는 문제를 수정했습니다. 이제 세션의 마지막 커밋을 사용합니다 (2.1.348의 회귀).",
+      "/rewind가 체크포인트가 없는 대화로 /resume한 후 이전 대화에서만 편집된 파일을 덮어쓰거나 삭제하는 문제를 수정했습니다.",
+      "/rewind가 재시작 없이 압축된 세션을 복원한 후 macOS 및 Windows에서 잘못된 텍스트를 복원하는 문제를 수정했습니다. 재개된 세션에서 프롬프트에 의해 변경된 파일을 건너뛰는 문제도 수정했습니다.",
+      "대기 중인 메시지, 백그라운드 작업의 보고서 또는 활성 /goal이 중단된 작업을 다시 시작하는 문제를 수정했습니다. Bedrock, Vertex 및 Foundry 또는 텔레메트리가 꺼진 상태에서 발생합니다.",
+      "Ctrl+X Ctrl+K로 백그라운드 에이전트를 중지할 때 Claude가 완료된 백그라운드 명령 및 에이전트 결과를 놓치는 문제를 수정했습니다.",
+      "배경 작업이나 다른 세션의 메시지가 나중의 턴을 시작할 때 claude -p --output-format json --json-schema에서 structured_output가 누락되는 문제를 수정했습니다.",
+      "모든 도구가 --tools \"\"로 꺼져 있을 때 Claude가 허구의 도구 호출 및 테스트 결과를 작성하는 문제를 수정했습니다.",
+      "/plugin, /plugin enable, /plugin disable 또는 Uninstall 후 Enter를 누르고 있으면 플러그인이 우연히 설치되거나 잘못된 플러그인이 켜지거나 꺼지는 문제를 수정했습니다.",
+      "claude plugin install --config가 새로운 옵션 값을 저장한 후 \"already installed\"만 표시하는 문제를 수정했습니다 (anthropics/claude-code#102304).",
+      "claude plugin validate --strict가 plugin.json에서 로드되지 않는 commands, outputStyles 또는 workflows 파일을 전달하는 문제를 수정했습니다 (anthropics/claude-code#114158).",
+      "시작 시 Ctrl+C를 눌렀거나 macOS에서 종료하기 위해 누르고 있을 때 로그인이 갱신되는 동안 로그아웃되는 문제를 수정했습니다.",
+      "조직이 Enterprise로 이동한 후 다음 /login까지 Claude Code가 Team 플랜에 남아 있는 문제를 수정했습니다.",
+      "/clear를 실행하는 동안 큰 리포지토리가 인덱싱되고 있을 때 @가 파일을 찾지 못하는 문제를 수정했습니다. 또는 프로젝트의 .claude 폴더에서 I/O 오류가 발생할 때입니다.",
+      "claude install이 Ctrl+C로 중단되었을 때 성공을 보고하는 문제를 수정했습니다 (이제 코드 130으로 종료됩니다). 또한 claude doctor가 번들된 ripgrep이 실패할 때 검색을 OK로 보고하는 문제를 수정했습니다.",
+      "/run-skill-generator가 monorepo의 루트에서 시작할 때 앱의 기존 실행 기술을 누락하는 문제를 수정했습니다 (anthropics/claude-code#81842).",
+      "/diff가 Claude가 생성한 각 파일에 대해 추가 빈 줄을 계산하는 문제를 수정했습니다 (anthropics/claude-code#93710). 긴 리포지토리 이름을 탭에서 잘라내어 동일하게 보이도록 수정했습니다.",
+      "/stats 총알이 차트의 색상과 일치하지 않는 문제를 수정했습니다 (anthropics/claude-code#85473). 답변의 인라인 코드가 사용자 정의 테마의 권한 색상을 무시하는 문제를 수정했습니다 (anthropics/claude-code#73837).",
+      "에이전트 팀: 에이전트가 여전히 차단된 작업을 주장할 때 TaskUpdate가 경고하지 않는 문제를 수정했습니다 (anthropics/claude-code#101029).",
+      "원격 제어: Claude가 작업 중일 때 터미널 세션으로 전송된 /usage, /goal, /rename 및 기타 명령이 턴이 끝난 후에만 답변을 표시하는 문제를 수정했습니다.",
+      "데스크탑 앱에서 사용한 세션에서 claude --resume을 개선했습니다: 앱의 메모가 이제 한 줄로 표시되며, 자신의 메시지로 표시되지 않습니다.",
+      "/claude-api 스킬 개선: C#의 관리 에이전트 및 Ruby와 Rust의 배치 및 파일에 대한 가이드, 현재 Anthropic SDK에 맞는 코드 및 내장 도우미 사용",
+      "MCP 로그인 방식을 Claude가 제공하는 링크에서 변경: 브라우저에서 작업을 마친 후 Claude Code가 확인을 요청하며, 선택된 항목은 '아니오'; 요청할 수 없는 세션은 /mcp로 전송됨",
+      "샌드박스 사이트의 \"항상 허용\"을 /permissions에서 규칙을 삭제하자마자 종료되도록 변경, 재시작 없이, 포그라운드 세션에서",
+      "/background에서 실행 중인 샌드박스 명령이 네트워크 접근을 잃을 때 먼저 묻도록 변경",
+      "대부분의 애니메이션을 Mac의 Reduce Motion 설정이 켜져 있을 때 정지하도록 변경. 다시 활성화하려면 /config에서 \"Reduce motion\"을 끄세요",
+      "/model과 같은 대화 상자가 전체 화면에서 전사 내용을 흐리게 하도록 변경, 서드파티 제공자는 제외; 이를 끄려면 CLAUDE_CODE_DIM_BEHIND_DIALOGS=0으로 설정",
+      "대부분의 claude.ai 계정에서 데스크탑 알림을 세션 이름과 Claude의 응답 시작 부분을 표시하도록 변경; 이를 숨기려면 /config에서 \"Show previews in local notifications\"를 끄세요",
+      "claude plugin disable --all을 기본적으로 켜져 있는 내장 플러그인은 그대로 두도록 변경; 이전 실행에서 하나를 끄셨다면 claude plugin enable cc-plugin-<name>@builtin을 실행하세요",
+      "자체 호스팅 러너: --hide-token-from-sandbox 추가 (Windows에서는 사용 불가), Bash 샌드박스에서 세션 토큰의 대체물을 제공하는 명령",
+      "[VSCode] /plugin install <plugin>@<marketplace> 및 /plugin install <plugin> --marketplace <source> 추가, 해당 플러그인의 설치 단계를 엽니다."
+    ]
+  },
+  {
     "version": "2.1.352",
     "date": "2026-12-17",
     "commands": [
