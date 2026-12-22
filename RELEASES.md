@@ -1,9 +1,10 @@
 # Claude Code Changelog Dashboard
 
-> Checked daily at 06:00 KST | Last updated: 2026-12-19 00:14 UTC
+> Checked daily at 06:00 KST | Last updated: 2026-12-22 02:37 UTC
 
 | 버전 | 날짜 | 추가된 커맨드/약어 | 주요 기능 |
 |------|------|-------------------|----------|
+| **v2.1.354** | 2026-12-21 | — | Added Claude Opus 5.6 (claude-opus-5-6), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok / Added Claude Sonnet 5.6 (claude-sonnet-5-6), now the default Sonnet m... |
 | **v2.1.353** | 2026-12-18 | `--hide-token-from-sandbox` | Skills from MCP servers are now generally available / Added earlier_results to claude -p --output-format json: the answers of earlier turns, when background work starts another turn / Added ctrl+x ... |
 | **v2.1.352** | 2026-12-17 | — | Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment, each finding goes to its own branch's pull request / Added supp... |
 | **v2.1.351** | 2026-12-16 | — | Bug fixes and reliability improvements |
@@ -83,7 +84,6 @@
 | **v2.1.266** | 2026-09-08 | — | Fixed a 2.1.265 regression affecting LLM-gateway and proxy setups: the undocumented CLAUDE_CODE_USE_GATEWAY environment variable, previously ignored unless ANTHROPIC_BASE_URL and ANTHROPIC_AUTH_TOK... |
 | **v2.1.265** | 2026-09-08 | — | Added user.email and user.groups to the telemetry Claude Desktop and Cowork send through a Claude apps gateway, matching terminal sessions / Added support for pointing --plugin-dir at a folder of p... |
 | **v2.1.263** | 2026-09-06 | — | Bug fixes and reliability improvements |
-| **v2.1.261** | 2026-09-04 | `--append-subagent-system-prompt-file`, `/skill-doctor` | Added an "Organization policy" line to /status and claude doctor that says why your organization's policy could not be loaded, such as a proxy not passing the endpoint through / Added bashOutputMax... |
 
 ---
 
