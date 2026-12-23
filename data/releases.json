@@ -1,5 +1,27 @@
 [
   {
+    "version": "2.1.356",
+    "date": "2026-12-22",
+    "commands": [],
+    "features": [
+      "Bug fixes and reliability improvements"
+    ],
+    "features_ko": [
+      "버그 수정 및 안정성 향상"
+    ]
+  },
+  {
+    "version": "2.1.355",
+    "date": "2026-12-22",
+    "commands": [],
+    "features": [
+      "Bug fixes and reliability improvements"
+    ],
+    "features_ko": [
+      "버그 수정 및 안정성 향상"
+    ]
+  },
+  {
     "version": "2.1.354",
     "date": "2026-12-21",
     "commands": [
