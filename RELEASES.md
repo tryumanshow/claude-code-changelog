@@ -1,9 +1,10 @@
 # Claude Code Changelog Dashboard
 
-> Checked daily at 06:00 KST | Last updated: 2026-12-23 01:11 UTC
+> Checked daily at 06:00 KST | Last updated: 2026-12-24 01:17 UTC
 
 | 버전 | 날짜 | 추가된 커맨드/약어 | 주요 기능 |
 |------|------|-------------------|----------|
+| **v2.1.357** | 2026-12-23 | — | Bug fixes and reliability improvements |
 | **v2.1.356** | 2026-12-22 | — | Bug fixes and reliability improvements |
 | **v2.1.355** | 2026-12-22 | — | Bug fixes and reliability improvements |
 | **v2.1.354** | 2026-12-21 | — | Added Claude Opus 5.6 (claude-opus-5-6), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok / Added Claude Sonnet 5.6 (claude-sonnet-5-6), now the default Sonnet m... |
@@ -83,7 +84,6 @@
 | **v2.1.269** | 2026-09-11 | — | Added claude plugin eval: run a plugin's eval suite against Claude Code and get scored, reproducible results (JSON + HTML report); see claude plugin eval --help / Added /output-style [name] to list... |
 | **v2.1.268** | 2026-09-10 | `--remove-session-state` | Added to the Claude apps gateway: with pricing: set in gateway.yaml, signed-in Claude Code clients receive the same rates through managed settings, so /cost and telemetry match the spend meter / Ad... |
 | **v2.1.267** | 2026-09-09 | `--system-prompt-snapshot` | Added maxEffortLevel setting (top-level or per model under modelSettings): caps the effort level on every provider, including Bedrock, Vertex and Foundry; users can still pick a lower level / Added... |
-| **v2.1.266** | 2026-09-08 | — | Fixed a 2.1.265 regression affecting LLM-gateway and proxy setups: the undocumented CLAUDE_CODE_USE_GATEWAY environment variable, previously ignored unless ANTHROPIC_BASE_URL and ANTHROPIC_AUTH_TOK... |
 
 ---
 
