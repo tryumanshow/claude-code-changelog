@@ -1,5 +1,16 @@
 [
   {
+    "version": "2.1.358",
+    "date": "2026-12-24",
+    "commands": [],
+    "features": [
+      "Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf *, instead of asking or refusing"
+    ],
+    "features_ko": [
+      "Windows: Git Bash에서 cd out && rm -rf *와 같이 대상이 명시되지 않은 rm을 확인하는 자동 모드를 개선했습니다. 이제 묻거나 거부하지 않습니다."
+    ]
+  },
+  {
     "version": "2.1.357",
     "date": "2026-12-23",
     "commands": [],

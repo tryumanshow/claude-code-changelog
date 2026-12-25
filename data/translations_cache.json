@@ -4641,5 +4641,6 @@
   "1dec1246962786ec": "재개 또는 /branch에서 프롬프트를 선택할 때 현재 권한 모드를 유지하도록 /rewind 변경; 계획 모드 프롬프트는 여전히 계획 모드를 켬 (anthropics/claude-code#104342)",
   "39f1325fcda767ef": "상태 요약 및 --bg 이름을 CLAUDE_CODE_EXTRA_BODY에 설정된 inference_geo를 전송하도록 변경, 작은 모델(ANTHROPIC_DEFAULT_HAIKU_MODEL)이 Haiku 4.5인 경우 세션의 모델 사용",
   "dfc56dddb19827c3": "대부분의 애니메이션을 Linux에서 GNOME이 모션 감소로 설정되었을 때 정지하도록 변경. 다시 가져오려면 /config에서 \"모션 감소\"를 끄십시오",
-  "f8577c60bc84b726": "[VSCode] 창을 다시 로드한 후 압축 이전의 프롬프트를 누락하는 Rewind 수정 (목록에서 \"이전 메시지 표시\" 참조), /compact 직후 rewind 또는 fork가 기술 및 /goal을 잃음"
+  "f8577c60bc84b726": "[VSCode] 창을 다시 로드한 후 압축 이전의 프롬프트를 누락하는 Rewind 수정 (목록에서 \"이전 메시지 표시\" 참조), /compact 직후 rewind 또는 fork가 기술 및 /goal을 잃음",
+  "364b162508bd8593": "Windows: Git Bash에서 cd out && rm -rf *와 같이 대상이 명시되지 않은 rm을 확인하는 자동 모드를 개선했습니다. 이제 묻거나 거부하지 않습니다."
 }
